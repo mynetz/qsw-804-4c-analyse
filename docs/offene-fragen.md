@@ -6,6 +6,10 @@
 
 - Gibt der Switch getaggte Frames ab Werk unverändert weiter?
 
+## Hardware
+
+- Hat der Switch-Chip weitere nutzbare Prozessorkerne? Siehe [98DX8312](chips/98dx8312.md#prozessoren).
+
 ## Firmware und Konsole
 
 - Was steht in `mapping`, `pizza` und den beiden `device`-Dateien? Siehe [Firmware](firmware.md).

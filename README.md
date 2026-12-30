@@ -24,6 +24,7 @@
 
 ### Technik
 
+- [Switch-Chip 98DX8312](docs/chips/98dx8312.md)
 - [Firmware](docs/firmware.md): Start, Flash-Aufteilung, Konfigurationsdateien
 
 ### Nachschlagen

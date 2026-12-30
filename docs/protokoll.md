@@ -4,6 +4,7 @@
 
 ## 30.12.2026: Übernahme des bisherigen Stands
 
+- [98DX8312](chips/98dx8312.md) übernommen.
 - [Firmware](firmware.md) übernommen; Konfigurationsdateien erneut aus dem Log dekodiert, Ergebnis byteidentisch.
 - [Konsole](konsole.md) übernommen.
 - README, Glossar und Quellen angelegt.
