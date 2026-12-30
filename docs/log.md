@@ -2,6 +2,11 @@
 
 **In short:** Chronology of the steps, newest first. The switch has only been read, never modified.
 
+## 2026-12-30: Research on the switch chip
+
+- The Linux driver does not support ID `0xc81c`; new, unverified hints at internal ARM cores, see [98DX8312](chips/98dx8312.md#processors).
+- MikroTik's figures for the 98DX8332 checked against the source: 256 ACL rules, 32K MAC addresses, 10218 bytes.
+
 ## 2026-12-30: VLAN measurement through the switch
 
 - Tagged frames pass unchanged (case 1), see [Trunk operation](trunk-operation.md#result-2026-12-30).
