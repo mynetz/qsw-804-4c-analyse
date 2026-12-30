@@ -2,6 +2,11 @@
 
 **In short:** Chronology of the steps, newest first. The switch has only been read, never modified.
 
+## 2026-12-30: PHY capabilities and hidden commands
+
+- Speeds and EEE read from the PHY, see [88X3340](chips/88x3340p.md#capabilities-read-from-registers).
+- Undocumented commands and a second dangerous startup key found, see [Console](console.md).
+
 ## 2026-12-30: Configuration files and registers
 
 - All configuration files evaluated, see [Firmware](firmware.md#what-the-files-do).

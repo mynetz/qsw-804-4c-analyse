@@ -34,13 +34,18 @@ Evidence for all: `raw-data/qnap-console.log`. `show interfaces serdes ethernet 
 
 ## Dangerous commands
 
-- **Never:** `i2c w` (can permanently change EEPROMs) and the `x` key during startup (Xmodem, presumably firmware upload).
+- **Never:** `i2c w` (can permanently change EEPROMs) and the `x` key during startup (Xmodem image upload). Also never press `r` during startup: it **replaces the boot loader** (**confirmed**, text in the boot loader: "Press r to replace booton via Xmodem"; not shown in the recorded boot log).
 - **Only with approval:** `w`, `wr`, `wrd`, `mw`, `reg w`, `xsmireg w`, `config run`, `port`, `ap_oper`, `interface`, `reset`.
 - Use `md` only on known flash addresses. Invalid addresses may crash the firmware (**assumed**).
+
+## Commands not listed in the help
+
+Found as text in the firmware, **not tried**: `i2c probe [channel]`, `device_enable [dev] [0|1]`, `delay`, `config rerun`, and `wrd` with the form `devNum portGroup address data mask [DFX]`. `i2c probe` would scan the bus and must not be used without approval.
 
 ## Notes
 
 - `wrd` appears in the configuration files but not in the help. Whether it works interactively is untested.
+- Numbers without `0x` are read as **hexadecimal** by `xsmireg` (**derived**: device `31` returned `0xffff`, `0x1f` the expected values). `md` lengths are decimal. Always write `0x`.
 - Reading with `mib-cnt` **clears the counters** (**confirmed**: after the first reading, the second showed exactly the 4118 broadcast and 44156 unicast frames sent in between, `raw-data/vlan-test/2026-12-30-console-*.log`).
 - Port 5 counts at `0x12001400` (**confirmed**, log); port 7 at `0x12001C00` (**confirmed**). Both fit `0x12000000 + port × 0x400` (**derived**).
 
