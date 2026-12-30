@@ -4,7 +4,7 @@
 
 ## Result (2026-12-30)
 
-Measured between switch ports 5 (10G) and 7 (1G), both directions. All **confirmed**; files are in `raw-data/vlan-test/`.
+Measured between switch ports 5 (10G) and 7 (1G), both directions. All **confirmed**; files are in `raw-data/vlan-test/`. Interface names and MAC addresses of the test adapters were replaced there by placeholders (`adapterA`, `adapterB`); nothing else was changed.
 
 | Test | Result | Evidence |
 |---|---|---|
