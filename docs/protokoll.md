@@ -4,6 +4,7 @@
 
 ## 30.12.2026: Auswertung vorhandener Dateien (neu)
 
+- Port-Eigenschaften werden von `fc_qos_config` mit gleichen Werten erneut geschrieben, siehe [VLAN-Register](vlan.md#port-eigenschaften).
 - Abweichung bei der Geräte-ID: Log zeigt `0xc81c0`, siehe [98DX8312](chips/98dx8312.md#geräte-id).
 
 ## 30.12.2026: Übernahme des bisherigen Stands
