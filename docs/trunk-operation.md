@@ -16,6 +16,13 @@ Measured between switch ports 5 (10G) and 7 (1G), both directions. All **confirm
 
 The switch counters match the test frames exactly (4118 broadcast and 44156 unicast on each port, `2026-12-30-console-after.log`), so the traffic really crossed the switch. A control measurement with a direct cable was skipped: it would only be needed to explain dropped or changed frames.
 
+## MAC learning is shared by all VLANs
+
+A MAC address learned in one VLAN also applies in all others and to untagged frames (**confirmed**, 5 of 5 attempts for each combination and direction, `raw-data/vlan-test/2026-12-30-learning-test.txt`). The switch therefore behaves as if it did not evaluate the tags at all.
+
+- Unproblematic: a router with one cable that uses the same MAC in all VLANs.
+- Problematic: the same MAC appears in different VLANs on **different ports**, for example a router with separate cables per VLAN and one shared MAC, or a device bridging two VLANs. Frames may then go to the wrong port (**derived**).
+
 ## Decision path
 
 The test script prints its results in German.
@@ -39,6 +46,7 @@ The IDs exist only as tags in the test frames; nothing was configured on the com
 
 - The managed neighbouring devices determine the native VLAN. It must be the same on all trunk ports and must not be sent tagged anywhere.
 - Every port receives the broadcasts of every VLAN. The switch separates nothing by itself; only connect devices that may see all VLANs.
+- Connect each router or managed switch with a single cable carrying all VLANs, see [MAC learning](#mac-learning-is-shared-by-all-vlans).
 - Tag 1 stays tagged and separate on the cable. The fear that it would be mixed with untagged frames is **refuted** for the tested path. Neighbouring devices often use VLAN 1 as their native VLAN, so other numbers are still the simpler choice.
 
 ## Acceptance tests

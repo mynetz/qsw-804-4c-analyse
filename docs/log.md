@@ -6,6 +6,10 @@
 
 - Tagged frames pass unchanged (case 1), see [Trunk operation](trunk-operation.md#result-2026-12-30).
 
+## 2026-12-30: MAC learning
+
+- Addresses are learned jointly for all VLANs, see [Trunk operation](trunk-operation.md#mac-learning-is-shared-by-all-vlans).
+
 ## 2026-12-30: Port status before the VLAN test
 
 - First new access to the switch, read only: exactly two ports have a link, see [Ports](ports.md).
