@@ -1,0 +1,11 @@
+# Protokoll
+
+**Kurz gesagt:** Chronologie der Schritte, neueste zuerst. Alle Einträge vom 30.12.2026 bis zur Messung sind Übernahmen oder Auswertungen vorhandener Daten, ohne neuen Zugriff auf den Switch.
+
+## 30.12.2026: Übernahme des bisherigen Stands
+
+- README, Glossar und Quellen angelegt.
+- Rohdaten und Werkzeuge unverändert kopiert.
+- Repository angelegt.
+
+[Zurück zur Übersicht](../README.md)
