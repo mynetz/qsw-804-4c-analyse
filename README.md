@@ -20,6 +20,7 @@
 
 ### Nutzung
 
+- [VLAN-Register](docs/vlan.md): was über die internen Einstellungen bekannt ist
 - [Konsole](docs/konsole.md): Zugang und geprüfte Befehle
 
 ### Technik

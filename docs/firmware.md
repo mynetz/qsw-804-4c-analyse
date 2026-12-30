@@ -44,6 +44,6 @@ Adressen und Größen: **bestätigt** (`config list`). Die vorhandenen Dateien l
 
 `md 0xb01d34d0 28512` liest alles von `led_config` bis `xfi_tx` in rund 7 Sekunden (laut früherer Analyse). Der Dump wurde zweimal gelesen, ohne Widerspruch (**bestätigt** mit `werkzeuge/qsw_md_decode.py`).
 
-Siehe auch: [Konsole](konsole.md), VLAN-Register
+Siehe auch: [Konsole](konsole.md), [VLAN-Register](vlan.md)
 
 [Zurück zur Übersicht](../README.md)
