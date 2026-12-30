@@ -24,6 +24,6 @@
 
 - What do `mapping`, `pizza` and the two `device` files contain? See [Firmware](firmware.md).
 - Can the whole flash be read with `md`? See [Firmware](firmware.md).
-- Does `wrd` work interactively, and does reading clear the MIB counters? See [Console](console.md).
+- Does `wrd` work interactively? See [Console](console.md).
 
 [Back to overview](../README.md)

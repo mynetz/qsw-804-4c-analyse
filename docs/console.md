@@ -38,10 +38,11 @@ Evidence for all: `raw-data/qnap-console.log`. `show interfaces serdes ethernet 
 - **Only with approval:** `w`, `wr`, `wrd`, `mw`, `reg w`, `xsmireg w`, `config run`, `port`, `ap_oper`, `interface`, `reset`.
 - Use `md` only on known flash addresses. Invalid addresses may crash the firmware (**assumed**).
 
-## Open
+## Notes
 
 - `wrd` appears in the configuration files but not in the help. Whether it works interactively is untested.
-- Port 5 counts at `0x12001400` (**confirmed**, log); `0x12000000 + port × 0x400` is **assumed**.
+- Reading with `mib-cnt` **clears the counters** (**confirmed**: after the first reading, the second showed exactly the 4118 broadcast and 44156 unicast frames sent in between, `raw-data/vlan-test/2026-12-30-console-*.log`).
+- Port 5 counts at `0x12001400` (**confirmed**, log); port 7 at `0x12001C00` (**confirmed**). Both fit `0x12000000 + port × 0x400` (**derived**).
 
 See also: [Firmware](firmware.md), [VLAN registers](vlan.md)
 

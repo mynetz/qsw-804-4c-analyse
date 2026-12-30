@@ -14,6 +14,10 @@
 
 - Port and PHY numbers run in opposite directions, contrary to the earlier analysis, see [Ports](ports.md#port-and-phy-numbers-run-in-opposite-directions).
 
+## 2026-12-30: MIB counters
+
+- Reading clears the counters, see [Console](console.md#notes).
+
 ## 2026-12-30: Port status before the VLAN test
 
 - First new access to the switch, read only: exactly two ports have a link, see [Ports](ports.md).
