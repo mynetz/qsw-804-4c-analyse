@@ -4,6 +4,7 @@
 
 ## 30.12.2026: Übernahme des bisherigen Stands
 
+- [LCMXO2](chips/lcmxo2.md) übernommen.
 - [Mikrocontroller](chips/mcu.md) übernommen.
 - [88X3340](chips/88x3340p.md) übernommen.
 - [98DX8312](chips/98dx8312.md) übernommen.
