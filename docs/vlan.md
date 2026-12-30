@@ -37,6 +37,6 @@ VLAN 2 (`0x032c0020`, `0x4b000080`) liest 0 (**bestätigt**) und ist demnach ver
 
 `0x01210000 + Port × 0x10`, laut `vlan_config` je `0x04004000 0x30008000 0x00000200 0x00000000`. Darin steckt vermutlich die PVID. Kandidaten für PVID 1: Wort 0 Bit 14 oder 26, Wort 1 Bit 15, 28 oder 29, Wort 2 Bit 9.
 
-Siehe auch: Trunk-Betrieb, [Firmware](firmware.md), [Konsole](konsole.md)
+Siehe auch: [Trunk-Betrieb](trunk-betrieb.md), [Firmware](firmware.md), [Konsole](konsole.md)
 
 [Zurück zur Übersicht](../README.md)

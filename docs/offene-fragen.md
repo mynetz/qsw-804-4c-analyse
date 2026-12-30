@@ -5,6 +5,8 @@
 ## Hauptziel
 
 - Gibt der Switch getaggte Frames ab Werk unverändert weiter?
+- Wie behandelt er Frames mit Tag 1? Siehe [Trunk-Betrieb](trunk-betrieb.md).
+- Werden BPDUs durchgelassen? Siehe [Trunk-Betrieb](trunk-betrieb.md).
 - Wo steckt die PVID in den Port-Eigenschaften? Siehe [VLAN-Register](vlan.md#port-eigenschaften).
 - Welcher Wert bedeutet „getaggt“ in der Tagging-Tabelle? Siehe [VLAN-Register](vlan.md).
 
