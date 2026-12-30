@@ -22,6 +22,7 @@
 
 - [Betrieb als Trunk-Switch](docs/trunk-betrieb.md): Hauptziel, Entscheidungsweg, Regeln
 - [VLAN-Register](docs/vlan.md): was über die internen Einstellungen bekannt ist
+- [Fähigkeiten](docs/faehigkeiten.md): was der Chip kann und was das Gerät kann
 - [Konsole](docs/konsole.md): Zugang und geprüfte Befehle
 
 ### Technik

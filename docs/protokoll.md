@@ -4,6 +4,7 @@
 
 ## 30.12.2026: Übernahme des bisherigen Stands
 
+- [Fähigkeiten](faehigkeiten.md) übernommen.
 - [Trunk-Betrieb](trunk-betrieb.md) übernommen.
 - [VLAN-Register](vlan.md) übernommen.
 - [Ports](ports.md) übernommen.
