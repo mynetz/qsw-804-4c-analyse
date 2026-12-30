@@ -31,6 +31,7 @@
 - [Logikbaustein LCMXO2](docs/chips/lcmxo2.md)
 - [Platine](docs/platine.md)
 - [Steckplatz LAN_BOARD](docs/pcie-lan-board.md)
+- [Ports](docs/ports.md)
 - [Firmware](docs/firmware.md): Start, Flash-Aufteilung, Konfigurationsdateien
 
 ### Nachschlagen

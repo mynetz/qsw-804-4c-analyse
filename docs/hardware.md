@@ -12,6 +12,6 @@
 
 Status und Belege stehen auf den Einzelseiten.
 
-Siehe auch: [Platine](platine.md), Ports
+Siehe auch: [Platine](platine.md), [Ports](ports.md)
 
 [Zurück zur Übersicht](../README.md)

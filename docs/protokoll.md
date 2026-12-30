@@ -4,6 +4,7 @@
 
 ## 30.12.2026: Übernahme des bisherigen Stands
 
+- [Ports](ports.md) übernommen.
 - [Steckplatz LAN_BOARD](pcie-lan-board.md) übernommen.
 - [Platine](platine.md) übernommen.
 - [Hardware-Übersicht](hardware.md) übernommen.
