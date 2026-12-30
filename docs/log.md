@@ -2,6 +2,10 @@
 
 **In short:** Chronology of the steps, newest first. The switch has only been read, never modified.
 
+## 2026-12-30: VLAN measurement through the switch
+
+- Tagged frames pass unchanged (case 1), see [Trunk operation](trunk-operation.md#result-2026-12-30).
+
 ## 2026-12-30: Port status before the VLAN test
 
 - First new access to the switch, read only: exactly two ports have a link, see [Ports](ports.md).

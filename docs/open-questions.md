@@ -4,9 +4,8 @@
 
 ## Main goal
 
-- Does the switch pass tagged frames unchanged out of the box? See [Trunk operation](trunk-operation.md).
-- How does it treat frames with tag 1? See [Trunk operation](trunk-operation.md).
-- Are BPDUs passed through? See [Trunk operation](trunk-operation.md).
+- Do the results also apply to the SFP+ ports, to jumbo frames and to real STP operation? See [Trunk operation](trunk-operation.md#acceptance-tests).
+- Which register makes the switch pass tags unchanged? See [VLAN registers](vlan.md).
 - Where in the port properties is the PVID? See [VLAN registers](vlan.md#port-properties).
 - Which value means "tagged" in the tagging table? See [VLAN registers](vlan.md).
 

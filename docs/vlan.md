@@ -1,6 +1,6 @@
 # VLAN registers
 
-**In short:** Out of the box the firmware sets up only VLAN 1, with all ports. How the switch treats tagged frames cannot be read from this with certainty and must be measured. All meanings on this page are derived, as Marvell's documentation was not available.
+**In short:** Out of the box the firmware sets up only VLAN 1, with all ports. Tagged frames nevertheless pass unchanged, as [measured](trunk-operation.md#result-2026-12-30). Which register causes this is unknown. All meanings on this page are derived, as Marvell's documentation was not available.
 
 ## Tables
 

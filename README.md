@@ -9,14 +9,14 @@
 **What is known, what is open?**
 
 - Known: the main components, the startup sequence and many factory settings.
-- Open, and most important: whether the switch passes VLAN markings through unchanged out of the box. This will be measured next.
-- Also open: what else the chip can do in this device.
+- Good news: **the switch passes VLAN markings through unchanged, straight out of the box.** This was measured between two of its ports.
+- Open: whether this also holds for the remaining ports, and what else the chip can do in this device.
 
-**What is the benefit, and what are the risks?** In the best case the switch can be used in a VLAN network without any modification. If settings had to be changed, they would probably be lost at power-off and would have to be applied again after every start. Until then the networks would not be separated. Wrong changes could disrupt or damage the device. So far, the switch has therefore **only been read, never modified**.
+**What is the benefit, and what are the risks?** The switch can be used in a VLAN network without any modification. It does not separate the networks itself, though: the devices connected to it must do that. Changing internal settings is therefore not necessary, and wrong changes could disrupt or damage the device. So far, the switch has therefore **only been read, never modified**.
 
 ## Status
 
-2026-12-30: Existing findings taken over from the earlier analysis. The VLAN measurement is still pending.
+2026-12-30: Existing findings taken over from the earlier analysis. VLAN measurement done: tagged frames pass unchanged, no configuration needed.
 
 ## Contents
 
