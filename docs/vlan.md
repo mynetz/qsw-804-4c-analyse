@@ -39,6 +39,16 @@ VLAN 2 (`0x032c0020`, `0x4b000080`) liest 0 (**bestätigt**) und ist demnach ver
 
 `fc_qos_config` schreibt dieselben 128 Werte später noch einmal, ohne Unterschied (**bestätigt**, Dateivergleich). Unter den danach verarbeiteten Dateien ändert keine diese Adressen. Die Live-Werte sollten also denen aus `vlan_config` entsprechen (**abgeleitet**, noch nicht live gelesen).
 
+## Framegröße
+
+`jumbo_9216` setzt drei Stellen, die alle rechnerisch 9216 Bytes ergeben (**abgeleitet**):
+
+- `0x10000000 + Port × 0x1000`: `(0xc801 & 0x7ffc) >> 2 = 4608`, mal 2 = 9216, für Port 0–11
+- `0x100c0004 + Port × 0x1000`: `0x1200 = 4608`, mal 2 = 9216, für Port 0–11
+- `0x03000140`, obere 16 Bits: `0x2400 = 9216`
+
+Die letzte Stelle ist vermutlich ein Größenprofil, auf das Bit 5 der VLAN-Eigenschaften verweist. Das stützt die Vermutung oben. Ein neues VLAN ohne dieses Bit hätte womöglich eine kleinere Grenze.
+
 Siehe auch: [Trunk-Betrieb](trunk-betrieb.md), [Firmware](firmware.md), [Konsole](konsole.md)
 
 [Zurück zur Übersicht](../README.md)
