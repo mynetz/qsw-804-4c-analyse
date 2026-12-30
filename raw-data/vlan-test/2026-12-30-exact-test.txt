@@ -1,0 +1,30 @@
+2026-12-30T11:15:26+01:00
+adapterA rx_packets:4554 tx_packets:234 rx_errors:0 rx_crc_errors:0 rx_dropped:378 tx_errors:0 tx_dropped:7 carrier_changes=4
+adapterB rx_packets:60 tx_packets:87 rx_errors:0 rx_crc_errors:0 rx_dropped:42 tx_errors:0 tx_dropped:0 carrier_changes=2
+adapterA -> adapterB
+  VLAN 1-4094 broadcast    identical 4094/4094 
+  VLAN 1-4094 unicast      identical 4094/4094 
+  VLAN 10, priority 0-7    identical 8/8 
+  VLAN 0 (priority tag)    identical 8/8 
+  double tag 8100/8100     identical 1/1 
+  double tag 88a8/8100     identical 1/1 
+  1500 bytes untagged      identical 10/10 
+  1500 bytes, VLAN 10      identical 10/10 
+  STP address              identical 1/1 
+  LACP address             identical 1/1 
+  802.1X address           identical 1/1 
+  LLDP address             identical 1/1 
+adapterB -> adapterA
+  VLAN 1-4094 broadcast    identical 4094/4094 
+  VLAN 1-4094 unicast      identical 4094/4094 
+  VLAN 10, priority 0-7    identical 8/8 
+  VLAN 0 (priority tag)    identical 8/8 
+  double tag 8100/8100     identical 1/1 
+  double tag 88a8/8100     identical 1/1 
+  1500 bytes untagged      identical 10/10 
+  1500 bytes, VLAN 10      identical 10/10 
+  STP address              identical 1/1 
+  LACP address             identical 1/1 
+  802.1X address           identical 1/1 
+  LLDP address             identical 1/1 
+exit=0

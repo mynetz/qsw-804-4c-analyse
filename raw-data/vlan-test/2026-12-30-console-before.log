@@ -1,0 +1,53 @@
+
+> show interfaces status all
+Dev/Port       Mode       Link  Speed  Duplex  Loopback Mode
+--------  --------------  ----  -----  ------  -------------
+     0/0  Port not initialized or non-supported mode
+     0/1  Port not initialized or non-supported mode
+     0/2  Port not initialized or non-supported mode
+     0/3  Port not initialized or non-supported mode
+     0/4      10GBase-KR  Down
+     0/5      10GBase-KR    Up    10G    Full           None
+     0/6      10GBase-KR  Down
+     0/7           SGMII    Up     1G    Full           None
+     0/8      10GBase-KR  Down
+     0/9      10GBase-KR  Down
+    0/10      10GBase-KR  Down
+    0/11      10GBase-KR  Down
+    0/12  Port not initialized or non-supported mode
+    0/13  Port not initialized or non-supported mode
+    0/14  Port not initialized or non-supported mode
+    0/15  Port not initialized or non-supported mode
+    0/16  Port not initialized or non-supported mode
+    0/17  Port not initialized or non-supported mode
+    0/18  Port not initialized or non-supported mode
+    0/19  Port not initialized or non-supported mode
+    0/20  Port not initialized or non-supported mode
+    0/21  Port not initialized or non-supported mode
+    0/22  Port not initialized or non-supported mode
+    0/23  Port not initialized or non-supported mode
+    0/24  Port not initialized or non-supported mode
+    0/25  Port not initialized or non-supported mode
+    0/26  Port not initialized or non-supported mode
+    0/27  Port not initialized or non-supported mode
+    0/28  Port not initialized or non-supported mode
+    0/29  Port not initialized or non-supported mode
+    0/30  Port not initialized or non-supported mode
+    0/31  Port not initialized or non-supported mode
+    0/32  Port not initialized or non-supported mode
+> mib-cnt 5
+Counters for port 5. Offset 0x12001400
+Good octets received:        0x00000000000C5362
+Good octets sent:            0x000000000000FFA1
+Unicast frames received:     227
+Unicast frames sent:         32
+Broadcast frames received:   4160
+> mib-cnt 7
+Counters for port 7. Offset 0x12001C00
+Good octets received:        0x00000000000102C8
+Good octets sent:            0x00000000000C5061
+Unicast frames received:     32
+Unicast frames sent:         227
+Broadcast frames received:   9
+Tx FIFO Underrun and Tx CRC errors: 1
+> 

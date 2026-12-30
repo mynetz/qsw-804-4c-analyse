@@ -1,0 +1,12 @@
+2026-12-30T11:15:54+01:00
+adapterA -> adapterB, ungetaggt
+  sent 20000, received 20000, lost 0, duplicates 0, damaged 0, seen as {'ungetaggt': 20000}
+adapterB -> adapterA, ungetaggt
+  sent 20000, received 20000, lost 0, duplicates 0, damaged 0, seen as {'ungetaggt': 20000}
+adapterA -> adapterB, Tag 10
+  sent 20000, received 20000, lost 0, duplicates 0, damaged 0, seen as {'Tag 10': 20000}
+adapterB -> adapterA, Tag 10
+  sent 20000, received 20000, lost 0, duplicates 0, damaged 0, seen as {'Tag 10': 20000}
+exit=0
+adapterA rx_packets:52784 tx_packets:48464 rx_errors:0 rx_crc_errors:0 rx_dropped:28594 tx_errors:0 tx_dropped:7 carrier_changes=4
+adapterB rx_packets:48290 tx_packets:48317 rx_errors:0 rx_crc_errors:0 rx_dropped:28258 tx_errors:0 tx_dropped:0 carrier_changes=2

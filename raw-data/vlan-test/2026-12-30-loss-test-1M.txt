@@ -1,0 +1,8 @@
+2026-12-30T11:18:01+01:00
+adapterA -> adapterB, ungetaggt
+  sent 1000000, received 1000000, lost 0, duplicates 0, damaged 0, seen as {'ungetaggt': 1000000}
+adapterB -> adapterA, ungetaggt
+  sent 1000000, received 1000000, lost 0, duplicates 0, damaged 0, seen as {'ungetaggt': 1000000}
+2026-12-30T11:23:20+01:00
+adapterA rx_errors=0 rx_crc=0 carrier_changes=4
+adapterB rx_errors=0 rx_crc=0 carrier_changes=2

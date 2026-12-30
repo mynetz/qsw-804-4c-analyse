@@ -1,0 +1,40 @@
+2026-12-30T11:14:44+01:00
+
+adapterA -> adapterB
+  ungetaggt  Broadcast  UNVERAENDERT
+  ungetaggt  Unicast    UNVERAENDERT
+  Tag 1      Broadcast  UNVERAENDERT
+  Tag 1      Unicast    UNVERAENDERT
+  Tag 2      Broadcast  UNVERAENDERT
+  Tag 2      Unicast    UNVERAENDERT
+  Tag 10     Broadcast  UNVERAENDERT
+  Tag 10     Unicast    UNVERAENDERT
+  Tag 20     Broadcast  UNVERAENDERT
+  Tag 20     Unicast    UNVERAENDERT
+  Tag 30     Broadcast  UNVERAENDERT
+  Tag 30     Unicast    UNVERAENDERT
+  Tag 100    Broadcast  UNVERAENDERT
+  Tag 100    Unicast    UNVERAENDERT
+  Tag 4094   Broadcast  UNVERAENDERT
+  Tag 4094   Unicast    UNVERAENDERT
+  ungetaggt  BPDU-Ziel  UNVERAENDERT
+
+adapterB -> adapterA
+  ungetaggt  Broadcast  UNVERAENDERT
+  ungetaggt  Unicast    UNVERAENDERT
+  Tag 1      Broadcast  UNVERAENDERT
+  Tag 1      Unicast    UNVERAENDERT
+  Tag 2      Broadcast  UNVERAENDERT
+  Tag 2      Unicast    UNVERAENDERT
+  Tag 10     Broadcast  UNVERAENDERT
+  Tag 10     Unicast    UNVERAENDERT
+  Tag 20     Broadcast  UNVERAENDERT
+  Tag 20     Unicast    UNVERAENDERT
+  Tag 30     Broadcast  UNVERAENDERT
+  Tag 30     Unicast    UNVERAENDERT
+  Tag 100    Broadcast  UNVERAENDERT
+  Tag 100    Unicast    UNVERAENDERT
+  Tag 4094   Broadcast  UNVERAENDERT
+  Tag 4094   Unicast    UNVERAENDERT
+  ungetaggt  BPDU-Ziel  UNVERAENDERT
+exit=0
