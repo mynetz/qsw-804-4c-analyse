@@ -2,6 +2,11 @@
 
 **In short:** Chronology of the steps, newest first. The switch has only been read, never modified.
 
+## 2026-12-30: Configuration files and registers
+
+- All configuration files evaluated, see [Firmware](firmware.md#what-the-files-do).
+- Port properties confirmed live; VLANs 100 and 4094 are not set up, see [VLAN registers](vlan.md#why-tags-pass).
+
 ## 2026-12-30: Firmware backup
 
 - Both firmware copies read, identical apart from 224 bytes in the boot loader, see [Firmware](firmware.md#backup).

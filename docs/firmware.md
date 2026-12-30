@@ -72,6 +72,28 @@ Addresses and sizes: **confirmed** (`config list`). The available files are deco
 
 `md 0xb01d34d0 28512` reads everything from `led_config` to `xfi_tx` in about 7 seconds (per earlier analysis). The dump was read twice without contradictions (**confirmed** with `tools/qsw_md_decode.py`).
 
+### What the files do
+
+All are plain lists of register writes (**confirmed**). Meanings are **derived** from values and names.
+
+| File | Content |
+|---|---|
+| device (1), (2) | basic setup, marked "CPSS baseline version: 4.2.124" (Marvell's driver package), includes the [VLAN tag types](vlan.md#tag-types) |
+| mapping | assignment of ports to internal resources |
+| pizza | 4206 lines, probably the time slots for the port bandwidths |
+| fc_qos_config | flow control, queues, priorities |
+| eee_config | energy saving (EEE) in the PHY |
+| led_config | LED behaviour |
+| jumbo_9216 | [frame size](vlan.md#frame-size) |
+| xfi_tx | transmit signals of the SFP+ ports |
+
+None contains comments on VLAN or PVID.
+
+### Texts in the firmware
+
+- No commands or messages for VLAN, LAG, mirroring, spanning tree or LACP (**confirmed**, text search in the image).
+- No mention of Linux, U-Boot, DDR or PCIe. "msys" appears only in the interrupt messages `Interrupt to msys generated` and `doorbell from MSYS` (**confirmed**).
+
 See also: [Console](console.md), [VLAN registers](vlan.md)
 
 [Back to overview](../README.md)

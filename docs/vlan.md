@@ -1,6 +1,6 @@
 # VLAN registers
 
-**In short:** Out of the box the firmware sets up only VLAN 1, with all ports. Tagged frames nevertheless pass unchanged, as [measured](trunk-operation.md#result-2026-12-30). Which register causes this is unknown. All meanings on this page are derived, as Marvell's documentation was not available.
+**In short:** Out of the box the firmware sets up only VLAN 1, with all ports. Tagged frames nevertheless pass unchanged, as [measured](trunk-operation.md#result-2026-12-30). See [Why tags pass](#why-tags-pass). All meanings on this page are derived, as Marvell's documentation was not available.
 
 ## Tables
 
@@ -37,7 +37,15 @@ VLAN 2 (`0x032c0020`, `0x4b000080`) reads 0 (**confirmed**), so it presumably do
 
 `0x01210000 + port × 0x10`, per `vlan_config` always `0x04004000 0x30008000 0x00000200 0x00000000`. This presumably contains the PVID. Candidates for PVID 1: word 0 bit 14 or 26, word 1 bit 15, 28 or 29, word 2 bit 9.
 
-`fc_qos_config` later writes the same 128 values again without any difference (**confirmed**, file comparison). None of the files processed after it changes these addresses. The live values should therefore match `vlan_config` (**derived**, not yet read live).
+`fc_qos_config` later writes the same 128 values again without any difference (**confirmed**, file comparison). None of the files processed after it changes these addresses. The live values should therefore match `vlan_config` (**confirmed** by reading ports 4, 5 and 7 live, `raw-data/console/2026-12-30-task-A-F.log`).
+
+## Tag types
+
+`device (2)` enters the known tag types `0x88a8` and `0x8100` (`0x1700039c`, `0x170003a0`, `0x170003a4` and matching addresses at `0x6800…` and `0x6900…`). Live values match (**confirmed**). This is probably the table meant by idea 2b in [Trunk operation](trunk-operation.md#decision-path) (**assumed**). It is not needed, because tags pass anyway.
+
+## Why tags pass
+
+VLANs 100 and 4094 are not set up either (`0x032c0640` and `0x032cffe0` read 0, **confirmed**), yet their frames pass, and [MAC learning is shared](trunk-operation.md#mac-learning-is-shared-by-all-vlans). The switch therefore probably assigns **every** frame to VLAN 1 regardless of its tag and leaves the tag untouched (**derived**). Which bit in the port properties does this is unknown.
 
 ## Frame size
 

@@ -5,7 +5,7 @@
 ## Main goal
 
 - Do the results also apply to jumbo frames and to real STP operation? The SFP+ ports cannot be tested, as no SFP+ devices are available. See [Trunk operation](trunk-operation.md#acceptance-tests).
-- Which register makes the switch pass tags unchanged? See [VLAN registers](vlan.md).
+- Which register makes the switch pass tags unchanged? See [VLAN registers](vlan.md#why-tags-pass).
 - Where in the port properties is the PVID? See [VLAN registers](vlan.md#port-properties).
 - Which value means "tagged" in the tagging table? See [VLAN registers](vlan.md).
 
