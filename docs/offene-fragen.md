@@ -13,6 +13,7 @@
 - Welcher Mikrocontroller ist verbaut und was tut er? Siehe [Mikrocontroller](chips/mcu.md).
 - Wie kommen die LED-Daten zum CPLD? Siehe [LCMXO2](chips/lcmxo2.md).
 - Was befindet sich auf der Unterseite der Platine? Siehe [Platine](platine.md).
+- Wie ist die Rollenverteilung am Steckplatz `LAN_BOARD`? Siehe [LAN_BOARD](pcie-lan-board.md).
 
 ## Firmware und Konsole
 

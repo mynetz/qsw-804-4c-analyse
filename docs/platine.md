@@ -7,7 +7,7 @@ Alle Beobachtungen stammen aus der Sichtprüfung der Oberseite (laut früherer A
 | Beobachtung (bestätigt) | Deutung (vermutet) |
 |---|---|
 | Leerer Platz für einen zweiten PHY | gemeinsames Layout mit einem Modell mit 8 Combo-Ports (QSW-1208-8C oder QSW-M1208-8C); passt zu den Adressen 8–11 in `port_config` |
-| Unbestückter Steckplatz `LAN_BOARD` | siehe LAN_BOARD |
+| Unbestückter Steckplatz `LAN_BOARD` | siehe [LAN_BOARD](pcie-lan-board.md) |
 | Anschluss `Aldrin Console` | serielle Konsole des Switch-Chips, wohl die bereits genutzte |
 | Anschlüsse `MCU_DEBUG_CONSOLE`, `MCU_ISP` | siehe [Mikrocontroller](chips/mcu.md) |
 | `LCMXO2-1200UHC` bei den LEDs | siehe [LCMXO2](chips/lcmxo2.md) |
