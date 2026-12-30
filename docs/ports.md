@@ -1,22 +1,22 @@
 # Ports
 
-**Kurz gesagt:** Die Firmware nutzt acht interne Ports, 4 bis 11. Vermutlich sind 4–7 die Combo-Ports und 8–11 die reinen SFP+-Ports. Welche Buchse zu welcher Nummer gehört, ist noch nicht geprüft.
+**In short:** The firmware uses eight internal ports, 4 to 11. Ports 4–7 are presumably the combo ports and 8–11 the pure SFP+ ports. Which socket belongs to which number has not been checked yet.
 
-| Port | Befund | Status und Beleg |
+| Port | Finding | Status and evidence |
 |---|---|---|
-| 0–3 | nicht initialisiert | bestätigt: in `port_config` auskommentiert, Bootlog |
-| 4–7 | Combo-Ports, PHY-Adressen 4–7 | abgeleitet, Buchsen nicht zugeordnet |
-| 8–11 | reine SFP+-Ports | abgeleitet, Buchsen nicht zugeordnet |
-| 5 | hatte bei der Aufzeichnung Link: SGMII, 1G, Vollduplex | bestätigt (Log) |
+| 0–3 | not initialized | confirmed: commented out in `port_config`, boot log |
+| 4–7 | combo ports, PHY addresses 4–7 | derived, sockets not assigned |
+| 8–11 | pure SFP+ ports | derived, sockets not assigned |
+| 5 | had a link when recorded: SGMII, 1G, full duplex | confirmed (log) |
 
-`port_config` spricht die PHY-Adressen 4–11 an, obwohl an Adresse 8 kein PHY antwortet. Vermutlich teilt sich die Firmware mit einem größeren Modell.
+`port_config` addresses PHYs 4–11 although no PHY answers at address 8. The firmware is presumably shared with a larger model.
 
-## Weitere Belege aus den Dateien
+## Further evidence from the files
 
-- Der Bootlog meldet für Port 4–7 `type =3`, für Port 8–11 `type =1` (**bestätigt**). Das stützt die Aufteilung in zwei Portarten; die Bedeutung der Werte ist **vermutet**.
-- `xfi_tx` stellt die Sendesignale der Ports 8–11 von Hand ein (**bestätigt**). Das passt zu direkt angebundenen SFP+-Ports.
-- `eee_config` und `fc_qos_config` sprechen die PHY-Adressen **0–7** an, `port_config` und `led_config` dagegen 4–11 (**bestätigt**). Die frühere Analyse nennt nur 4–11. Die Dateien stammen also vermutlich aus verschiedenen Vorlagen.
+- The boot log reports `type =3` for ports 4–7 and `type =1` for ports 8–11 (**confirmed**). This supports the split into two kinds of port; the meaning of the values is **assumed**.
+- `xfi_tx` sets the transmit signals of ports 8–11 manually (**confirmed**). This fits directly attached SFP+ ports.
+- `eee_config` and `fc_qos_config` address PHYs **0–7**, whereas `port_config` and `led_config` address 4–11 (**confirmed**). The earlier analysis mentions only 4–11. The files therefore presumably come from different templates.
 
-Siehe auch: [88X3340](chips/88x3340p.md), [Firmware](firmware.md)
+See also: [88X3340](chips/88x3340p.md), [Firmware](firmware.md)
 
-[Zurück zur Übersicht](../README.md)
+[Back to overview](../README.md)

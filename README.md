@@ -1,49 +1,49 @@
-# QNAP QSW-804-4C: Was steckt in diesem Switch?
+# QNAP QSW-804-4C: what is inside this switch?
 
-**Was ist das für ein Gerät?** Der QSW-804-4C ist ein Netzwerk-[Switch](docs/glossar.md#switch): ein Verteiler, der Computer und andere Geräte per Kabel verbindet. Er ist schnell (bis 10 Gigabit pro Sekunde), hat aber keine Bedienoberfläche. Man steckt Kabel ein, mehr ist nicht vorgesehen.
+**What is this device?** The QSW-804-4C is a network [switch](docs/glossary.md#switch): a box that connects computers and other devices by cable. It is fast (up to 10 gigabits per second) but has no user interface. You plug in cables, and that is all it is meant to do.
 
-**Was ist daran interessant?** Verkauft wird er als einfacher Switch. Laut Aufdruck enthält er aber einen Chip, der auch in [verwalteten Switches](docs/glossar.md#verwalteter-switch) eingesetzt wird, also in Geräten mit vielen Einstellmöglichkeiten. Über einen Wartungsanschluss im Inneren lässt sich dem Gerät beim Arbeiten zusehen.
+**Why is it interesting?** It is sold as a simple switch. According to the marking, however, it contains a chip that is also used in [managed switches](docs/glossary.md#managed-switch), which offer many settings. A maintenance connector inside makes it possible to watch the device at work.
 
-**Was soll er können?** Vor allem eines: mehrere getrennte Netze über dasselbe Kabel weiterreichen, ohne sie zu vermischen. Die Technik dafür heißt [VLAN](docs/glossar.md#vlan).
+**What should it do?** One thing above all: pass several separate networks over the same cable without mixing them. The technique is called [VLAN](docs/glossary.md#vlan).
 
-**Was ist bekannt, was ist offen?**
+**What is known, what is open?**
 
-- Bekannt sind die wichtigsten Bausteine, der Startablauf und viele Werkseinstellungen.
-- Offen ist die wichtigste Frage: ob der Switch VLAN-Markierungen schon ab Werk unverändert weitergibt. Das wird als Nächstes gemessen.
-- Offen ist auch, was der Chip in diesem Gerät darüber hinaus leisten kann.
+- Known: the main components, the startup sequence and many factory settings.
+- Open, and most important: whether the switch passes VLAN markings through unchanged out of the box. This will be measured next.
+- Also open: what else the chip can do in this device.
 
-**Was bringt das, und welche Risiken gibt es?** Im besten Fall lässt sich der Switch ohne jeden Eingriff in einem Netz mit VLANs nutzen. Müssten Einstellungen geändert werden, wären sie nach dem Ausschalten vermutlich wieder weg und müssten nach jedem Start neu gesetzt werden. Bis dahin wären die Netze nicht getrennt. Falsche Eingriffe könnten das Gerät stören oder beschädigen. Bisher wurde deshalb **nur gelesen und nichts verändert**.
+**What is the benefit, and what are the risks?** In the best case the switch can be used in a VLAN network without any modification. If settings had to be changed, they would probably be lost at power-off and would have to be applied again after every start. Until then the networks would not be separated. Wrong changes could disrupt or damage the device. So far, the switch has therefore **only been read, never modified**.
 
-## Stand
+## Status
 
-30.12.2026: Bisherige Befunde aus der früheren Analyse übernommen. Messung der VLAN-Weitergabe steht aus.
+2026-12-30: Existing findings taken over from the earlier analysis. The VLAN measurement is still pending.
 
-## Inhalt
+## Contents
 
-### Nutzung
+### Usage
 
-- [Betrieb als Trunk-Switch](docs/trunk-betrieb.md): Hauptziel, Entscheidungsweg, Regeln
-- [VLAN-Register](docs/vlan.md): was über die internen Einstellungen bekannt ist
-- [Fähigkeiten](docs/faehigkeiten.md): was der Chip kann und was das Gerät kann
-- [Konsole](docs/konsole.md): Zugang und geprüfte Befehle
+- [Operation as a trunk switch](docs/trunk-operation.md): main goal, decision path, rules
+- [VLAN registers](docs/vlan.md): what is known about the internal settings
+- [Capabilities](docs/capabilities.md): what the chip can do and what the device can do
+- [Console](docs/console.md): access and tested commands
 
-### Technik
+### Technology
 
-- [Hardware-Übersicht](docs/hardware.md)
-- [Switch-Chip 98DX8312](docs/chips/98dx8312.md)
-- [Kupfer-PHY 88X3340](docs/chips/88x3340p.md)
-- [Mikrocontroller](docs/chips/mcu.md)
-- [Logikbaustein LCMXO2](docs/chips/lcmxo2.md)
-- [Platine](docs/platine.md)
-- [Steckplatz LAN_BOARD](docs/pcie-lan-board.md)
+- [Hardware overview](docs/hardware.md)
+- [Switch chip 98DX8312](docs/chips/98dx8312.md)
+- [Copper PHY 88X3340](docs/chips/88x3340p.md)
+- [Microcontroller](docs/chips/mcu.md)
+- [Logic device LCMXO2](docs/chips/lcmxo2.md)
+- [Circuit board](docs/board.md)
+- [LAN_BOARD slot](docs/pcie-lan-board.md)
 - [Ports](docs/ports.md)
-- [Firmware](docs/firmware.md): Start, Flash-Aufteilung, Konfigurationsdateien
+- [Firmware](docs/firmware.md): startup, flash layout, configuration files
 
-### Nachschlagen
+### Reference
 
-- [Offene Fragen](docs/offene-fragen.md)
-- [Glossar](docs/glossar.md)
-- [Quellen](docs/quellen.md)
-- [Protokoll](docs/protokoll.md)
+- [Open questions](docs/open-questions.md)
+- [Glossary](docs/glossary.md)
+- [Sources](docs/sources.md)
+- [Log](docs/log.md)
 
-Rohdaten liegen unter `rohdaten/`, Skripte unter `werkzeuge/`.
+Raw data is in `raw-data/`, scripts are in `tools/`.

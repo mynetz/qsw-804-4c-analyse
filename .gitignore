@@ -1,3 +1,4 @@
-# Firmware-Abbilder gehoeren QNAP bzw. Marvell und bleiben lokal
+# Firmware images belong to QNAP/Marvell and stay local
+raw-data/firmware/
 rohdaten/firmware/
 __pycache__/

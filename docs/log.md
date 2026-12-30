@@ -1,0 +1,23 @@
+# Log
+
+**In short:** Chronology of the steps, newest first. So far, all entries are takeovers or evaluations of existing data, without new access to the switch.
+
+## 2026-12-30: Wiki translated to English
+
+- All pages translated, files and folders renamed. Earlier commit messages remain in German.
+
+## 2026-12-30: Evaluation of existing files (new findings)
+
+- Port types in the boot log and PHY addresses 0–7 found in two files, see [Ports](ports.md).
+- Encoding of the frame size derived, see [VLAN registers](vlan.md#frame-size).
+- `fc_qos_config` writes the port properties again with the same values, see [VLAN registers](vlan.md#port-properties).
+- Device ID deviates: the log shows `0xc81c0`, see [98DX8312](chips/98dx8312.md#device-id).
+
+## 2026-12-30: Takeover of the existing state
+
+- All topic pages created from the earlier analysis and checked against log and configuration files where possible.
+- Configuration files decoded again from the log, result byte-identical.
+- Raw data and tools copied unchanged.
+- Repository created.
+
+[Back to overview](../README.md)

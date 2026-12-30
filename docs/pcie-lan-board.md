@@ -1,27 +1,27 @@
-# Steckplatz LAN_BOARD
+# LAN_BOARD slot
 
-**Kurz gesagt:** Der leere Steckplatz entspricht nach Bauform und Messungen dem Standard PCIe x1. Vermutlich war er für eine Steckkarte mit Management-Prozessor gedacht. Es darf vorerst nichts eingesteckt werden.
+**In short:** In form and measurements, the empty slot matches the PCIe x1 standard. It was presumably meant for a plug-in card with a management processor. Nothing may be plugged in for now.
 
-## Messungen am stromlosen Gerät (laut früherer Analyse)
+## Measurements on the unpowered device (per earlier analysis)
 
-| Befund | Status |
+| Finding | Status |
 |---|---|
-| 36 Kontakte, 4 Reihen zu 9 (A1–A18, B1–B18) | bestätigt |
-| Masse an A4, A12, A18, B4, B16, B18 | bestätigt, passt zum Standard |
-| B1, B2, A2, A3 verbunden (12-V-Gruppe) | bestätigt |
-| A16, A17, B14, B15 nicht auf Masse (Daten) | bestätigt |
-| Kondensatoren an B14/B15 bestückt | bestätigt (Sichtprüfung) |
-| Standardbelegung PCIe x1 | abgeleitet |
+| 36 contacts, 4 rows of 9 (A1–A18, B1–B18) | confirmed |
+| Ground on A4, A12, A18, B4, B16, B18 | confirmed, matches the standard |
+| B1, B2, A2, A3 connected (12 V group) | confirmed |
+| A16, A17, B14, B15 not grounded (data) | confirmed |
+| Capacitors at B14/B15 populated | confirmed (visual inspection) |
+| Standard PCIe x1 pinout | derived |
 
-Nicht gemeldet: Masse an A15, B7, B13. Offen: Verbindung der 12-V-Gruppe zur Versorgung, 3,3 V an B8, A9, A10, Leiterbahnen zum Switch-Chip, Widerstände am Takt A13/A14.
+Not reported: ground on A15, B7, B13. Open: connection of the 12 V group to the supply, 3.3 V on B8, A9, A10, traces to the switch chip, resistors on the clock A13/A14.
 
-## Rollenverteilung (vermutet)
+## Roles (assumed)
 
-1. **Bevorzugt:** Die Steckkarte trägt die CPU und ist Host. Dazu passt die PCIe-x1-Verbindung im Bootlog des QSW-M1208-8C.
-2. Der Switch-Chip ist Host, die Karte ein Netzwerkadapter. Dazu passt der Name, es setzt aber wohl interne CPU-Kerne voraus.
+1. **Preferred:** The plug-in card carries the CPU and is the host. The PCIe x1 link in the boot log of the QSW-M1208-8C fits this.
+2. The switch chip is the host and the card is a network adapter. The name fits this, but it would probably require internal CPU cores.
 
-**Vorsicht:** Weder Karte noch Rechner anschließen, solange Spannungen und Rollen unklar sind.
+**Caution:** Connect neither a card nor a computer while voltages and roles are unclear.
 
-Siehe auch: [98DX8312](chips/98dx8312.md#prozessoren), [Platine](platine.md)
+See also: [98DX8312](chips/98dx8312.md#processors), [Circuit board](board.md)
 
-[Zurück zur Übersicht](../README.md)
+[Back to overview](../README.md)

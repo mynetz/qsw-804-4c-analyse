@@ -1,13 +1,13 @@
-# Logikbaustein Lattice LCMXO2-1200UHC
+# Logic device Lattice LCMXO2-1200UHC
 
-**Kurz gesagt:** Ein programmierbarer Baustein nahe den LEDs. Er steuert vermutlich die Port-Anzeigen.
+**In short:** A programmable device near the LEDs. It presumably controls the port indicators.
 
-- Typ `LCMXO2-1200UHC` (MachXO2) mit internem Konfigurationsspeicher: **bestätigt** (Aufdruck, laut früherer Analyse).
-- Steuert die Port-LEDs: **vermutet** (Lage auf der Platine).
-- Weg der LED-Daten vom Switch-Chip: offen. `led_config` beschreibt die LED-Einstellungen der PHYs (Register `0xf020`–`0xf023`) und Switch-Register ab `0x21000000`; letztere könnten eine LED-Schnittstelle sein (**vermutet**).
+- Type `LCMXO2-1200UHC` (MachXO2) with internal configuration memory: **confirmed** (marking, per earlier analysis).
+- Controls the port LEDs: **assumed** (position on the board).
+- Path of the LED data from the switch chip: open. `led_config` contains the LED settings of the PHYs (registers `0xf020`–`0xf023`) and switch registers from `0x21000000`; the latter could be an LED interface (**assumed**).
 
-**Vorsicht:** JTAG nicht anschließen, den Baustein nicht löschen oder programmieren.
+**Caution:** Do not connect JTAG, and do not erase or program the device.
 
-Siehe auch: [Platine](../platine.md), [Firmware](../firmware.md)
+See also: [Circuit board](../board.md), [Firmware](../firmware.md)
 
-[Zurück zur Übersicht](../../README.md)
+[Back to overview](../../README.md)

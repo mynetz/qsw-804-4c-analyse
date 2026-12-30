@@ -1,17 +1,17 @@
-# Hardware-Übersicht
+# Hardware overview
 
-**Kurz gesagt:** Ein Switch-Chip verteilt die Daten, ein PHY bedient die Kupferbuchsen, dazu kommen zwei kleine Hilfsbausteine und ein Flash-Speicher.
+**In short:** A switch chip distributes the data and a PHY drives the copper sockets. There are also two small auxiliary devices and a flash memory.
 
-| Baustein | Aufgabe | Details |
+| Component | Purpose | Details |
 |---|---|---|
-| Marvell 98DX8312 | Switch-Chip mit Steuerprozessor | [98DX8312](chips/98dx8312.md) |
-| Marvell 88X3340 | Kupferanschlüsse | [88X3340](chips/88x3340p.md) |
-| Mikrocontroller, Typ unbekannt | unbekannt | [Mikrocontroller](chips/mcu.md) |
-| Lattice LCMXO2-1200UHC | vermutlich LEDs | [LCMXO2](chips/lcmxo2.md) |
-| SPI-Flash | Firmware | [Firmware](firmware.md#flash) |
+| Marvell 98DX8312 | switch chip with control processor | [98DX8312](chips/98dx8312.md) |
+| Marvell 88X3340 | copper ports | [88X3340](chips/88x3340p.md) |
+| Microcontroller, type unknown | unknown | [Microcontroller](chips/mcu.md) |
+| Lattice LCMXO2-1200UHC | presumably LEDs | [LCMXO2](chips/lcmxo2.md) |
+| SPI flash | firmware | [Firmware](firmware.md#flash) |
 
-Status und Belege stehen auf den Einzelseiten.
+Status and evidence are given on the individual pages.
 
-Siehe auch: [Platine](platine.md), [Ports](ports.md)
+See also: [Circuit board](board.md), [Ports](ports.md)
 
-[Zurück zur Übersicht](../README.md)
+[Back to overview](../README.md)

@@ -1,0 +1,30 @@
+# Open questions
+
+**In short:** What still needs to be clarified. Items that matter for the main goal come first.
+
+## Main goal
+
+- Does the switch pass tagged frames unchanged out of the box? See [Trunk operation](trunk-operation.md).
+- How does it treat frames with tag 1? See [Trunk operation](trunk-operation.md).
+- Are BPDUs passed through? See [Trunk operation](trunk-operation.md).
+- Where in the port properties is the PVID? See [VLAN registers](vlan.md#port-properties).
+- Which value means "tagged" in the tagging table? See [VLAN registers](vlan.md).
+
+## Hardware
+
+- Does the switch chip have further usable processor cores? See [98DX8312](chips/98dx8312.md#processors).
+- What does the final zero in `0xc81c0` stand for? See [98DX8312](chips/98dx8312.md#device-id).
+- Is the PHY really the P variant with MACsec and PTP? See [88X3340](chips/88x3340p.md).
+- Which microcontroller is fitted and what does it do? See [Microcontroller](chips/mcu.md).
+- How does the LED data reach the CPLD? See [LCMXO2](chips/lcmxo2.md).
+- What is on the underside of the board? See [Circuit board](board.md).
+- Which side is the host on the `LAN_BOARD` slot? See [LAN_BOARD](pcie-lan-board.md).
+- Which socket belongs to which port? See [Ports](ports.md).
+
+## Firmware and console
+
+- What do `mapping`, `pizza` and the two `device` files contain? See [Firmware](firmware.md).
+- Can the whole flash be read with `md`? See [Firmware](firmware.md).
+- Does `wrd` work interactively, and does reading clear the MIB counters? See [Console](console.md).
+
+[Back to overview](../README.md)

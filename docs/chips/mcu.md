@@ -1,15 +1,15 @@
-# Mikrocontroller
+# Microcontroller
 
-**Kurz gesagt:** Neben dem Switch-Chip gibt es offenbar einen zweiten kleinen Rechner mit eigenen Wartungsanschlüssen. Typ und Aufgabe sind unbekannt.
+**In short:** Besides the switch chip there appears to be a second small computer with its own maintenance connectors. Its type and purpose are unknown.
 
-| Beobachtung | Deutung | Status |
+| Observation | Interpretation | Status |
 |---|---|---|
-| Anschluss `MCU_DEBUG_CONSOLE` | eigene Debug-Konsole | Beschriftung bestätigt (Sichtprüfung), Funktion vermutet |
-| Anschluss `MCU_ISP` | Programmieranschluss | Beschriftung bestätigt (Sichtprüfung), Funktion vermutet |
-| Aufgabe | Lüfter, LEDs, Überwachung oder Einschaltfolge | vermutet |
+| Connector `MCU_DEBUG_CONSOLE` | separate debug console | label confirmed (visual inspection), function assumed |
+| Connector `MCU_ISP` | programming connector | label confirmed (visual inspection), function assumed |
+| Purpose | fan, LEDs, monitoring or power-on sequence | assumed |
 
-**Vorsicht:** `MCU_ISP` nicht anschließen, ein Programmiergerät könnte den Baustein löschen. `MCU_DEBUG_CONSOLE` nur mit Zustimmung, zunächst nur mithörend, nach Messung des Pegels und ohne VCC.
+**Caution:** Do not connect `MCU_ISP`, a programmer could erase the device. Connect `MCU_DEBUG_CONSOLE` only with approval, listening only at first, after measuring the signal level and without VCC.
 
-Siehe auch: [Platine](../platine.md)
+See also: [Circuit board](../board.md)
 
-[Zurück zur Übersicht](../../README.md)
+[Back to overview](../../README.md)

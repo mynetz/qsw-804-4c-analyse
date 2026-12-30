@@ -1,0 +1,47 @@
+# Console
+
+**In short:** The firmware accepts text commands over a serial port. Reading is tried and tested. Writing commands have never been used and require explicit approval.
+
+## Access
+
+- `/dev/ttyUSB0`, 115200 8N1, no flow control, prompt `> `. **Confirmed** (log).
+- Only one program may use the port at a time.
+- The device belongs to `root:dialout`; without membership in `dialout`, `sudo` is needed. **Confirmed** (2026-12-30).
+
+```
+sudo picocom --baud 115200 --databits 8 --parity n --stopbits 1 --flow n \
+  --noreset --imap lfcrlf --logfile qnap-console.log /dev/ttyUSB0
+```
+
+Quit with `C-a C-x`. Send commands one at a time and wait for the prompt: characters are missing from the help output (**confirmed**, log). Read important dumps twice and compare them.
+
+## Tested read commands
+
+| Command | Effect |
+|---|---|
+| `show version` | firmware version and date |
+| `show interfaces status all` | status of all ports |
+| `show interfaces status ethernet 0/5` | status of one port |
+| `config list` | configuration files with address and size |
+| `heap` | free memory |
+| `mib-cnt 5` | receive counters of a port |
+| `md <address> <bytes>` | dump memory, length in decimal, 32-bit little-endian words |
+| `reg r <address>` | read a switch register |
+| `xsmireg r <if> <phy> <device> <register>` | read a PHY register |
+
+Evidence for all: `raw-data/qnap-console.log`. `show interfaces serdes ethernet 0/5` fails, the correct syntax is unknown.
+
+## Dangerous commands
+
+- **Never:** `i2c w` (can permanently change EEPROMs) and the `x` key during startup (Xmodem, presumably firmware upload).
+- **Only with approval:** `w`, `wr`, `wrd`, `mw`, `reg w`, `xsmireg w`, `config run`, `port`, `ap_oper`, `interface`, `reset`.
+- Use `md` only on known flash addresses. Invalid addresses may crash the firmware (**assumed**).
+
+## Open
+
+- `wrd` appears in the configuration files but not in the help. Whether it works interactively is untested.
+- Port 5 counts at `0x12001400` (**confirmed**, log); `0x12000000 + port × 0x400` is **assumed**.
+
+See also: [Firmware](firmware.md), [VLAN registers](vlan.md)
+
+[Back to overview](../README.md)
