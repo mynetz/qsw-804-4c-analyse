@@ -13,6 +13,7 @@ Measured between switch ports 5 (10G) and 7 (1G), both directions. All **confirm
 | Priorities 0–7, priority tag (VID 0), double tags (`8100`/`8100`, `88a8`/`8100`) | identical | same file |
 | 1500-byte payload, untagged and VLAN 10 | identical | same file |
 | Frames to the STP, LACP, 802.1X and LLDP addresses | passed through, identical | same file |
+| 1,000,000 frames per direction, untagged | none lost or damaged | `2026-12-30-loss-test-1M.txt` |
 
 The switch counters match the test frames exactly (4118 broadcast and 44156 unicast on each port, `2026-12-30-console-after.log`), so the traffic really crossed the switch. A control measurement with a direct cable was skipped: it would only be needed to explain dropped or changed frames.
 
@@ -58,7 +59,7 @@ The IDs exist only as tags in the test frames; nothing was configured on the com
 | 3 | No mixing between VLANs and untagged | passed: each frame arrived only with its own tag |
 | 4 | Tag 1 | passed unchanged |
 | 5 | Large tagged frames | open, the test adapters allow an MTU of at most 1500 and 1504 (`ip -d link`) |
-| 6 | Copper–SFP+ and SFP+–SFP+ | open; only ports 5 and 7 tested |
+| 6 | Copper–SFP+ and SFP+–SFP+ | not planned, no SFP+ devices available; only ports 5 and 7 tested |
 | 7 | Directly after power-on | open; case 1 needs no script, so no unconfigured phase is expected |
 | 8 | BPDUs | destination address passed, real STP operation open |
 
