@@ -1,32 +1,53 @@
 # Capabilities
 
-**In short:** The chip family can do considerably more than the device offers. The figures come from documents on the family and on sister chips and have **not been checked on the device**.
+**In short:** The chip family can do much more than this device offers. As delivered, the device is a fast switch that passes VLAN tags. Everything beyond that would require register access without documentation or an additional CPU with software.
+
+"Chip" and "device" are kept apart: that the chip can do something does not mean this device can.
 
 ## Switch chip 98DX8312
 
-Certainty throughout: **assumed** for this model.
+Chip data come from the family or sister chips and are **assumed** for this model unless noted otherwise. "Register" means: could be set over the console if the registers were known.
 
-| Function | Specification | Source |
-|---|---|---|
-| MAC learning | separate per VLAN (IVL); this device is set up for [shared learning](trunk-operation.md#mac-learning-is-shared-by-all-vlans) | MikroTik, Prestera in general |
-| QoS | 8 queues per port, mapping of priorities, rate limits | MikroTik, Prestera in general |
-| VLAN | 802.1Q and 802.1ad, 4k active VLANs | MikroTik, Prestera in general |
-| MAC table | up to 32K; QNAP states 27K for this device | MikroTik (98DX8332), QNAP |
-| ACL rules | 256 | MikroTik (98DX8332) |
-| Maximum frame size | 10218 bytes; QNAP sets 9216 | MikroTik (98DX8332), `jumbo_9216` |
-| LAG (up to 8 ports), mirroring, port isolation, storm control | available | MikroTik, Prestera in general |
-| L3 | IPv4/IPv6 router, LPM tables | Marvell, 98DX83xx |
-| Tunnels | VXLAN-GPE, NVGRE, Geneve, SPB | Marvell, 98DX83xx |
-| Timestamps | PTP according to IEEE 1588v1/v2 | Marvell, 98DX83xx |
-| Speeds | 1G, 2.5G, 5G, 10G, 20G, 40G | Marvell, 98DX83xx, possibly not every variant |
+| Function | Chip | Used by QNAP firmware | Usable in this device | Evidence |
+|---|---|---|---|---|
+| Passing VLAN tags | yes | yes, all 4094 | **yes, confirmed** | [measurement](trunk-operation.md#result-2026-12-30) |
+| VLAN separation per port | 802.1Q, 4k active VLANs | no, only VLAN 1 | register, partly known | MikroTik, [VLAN registers](vlan.md) |
+| Q-in-Q | 802.1ad | no | double tags pass, **confirmed**; adding tags unknown | MikroTik, measurement |
+| MAC table | up to 32K; QNAP states 27K | yes, shared by all VLANs | size not checked | MikroTik (98DX8332), QNAP |
+| Frame size | 10218 bytes | 9216 | set, not tested | MikroTik (98DX8332), `jumbo_9216` |
+| Static LAG | up to 8 ports | no | register, unknown | MikroTik |
+| Mirroring, port isolation | yes | no | register, unknown | MikroTik |
+| ACL | 256 rules | no | register, unknown | MikroTik (98DX8332) |
+| Storm control | yes | not recognizable | register, unknown | MikroTik |
+| QoS | 8 queues per port | yes | factory setting, effect not measured | MikroTik, `fc_qos_config` |
+| L3 routing | IPv4/IPv6, LPM tables | no | practically no, needs a CPU with software | Marvell, 98DX83xx |
+| Tunnels | VXLAN-GPE, NVGRE, Geneve, SPB | no | practically no | Marvell, 98DX83xx |
+| Timestamps (PTP) | IEEE 1588v1/v2 | no | practically no | Marvell, 98DX83xx |
+| 20G, 40G | yes, possibly not every variant | modes named in the firmware (**confirmed**) | no matching ports | Marvell, firmware text |
+| LACP, RSTP | need software | no | no, only about 1.6 KB of memory free (**confirmed**; unit derived) | `heap` |
+| Internal ARM cores | open | no | open | [98DX8312](chips/98dx8312.md#processors) |
+| PCIe | probably yes | not recognizable | slot not fitted | [LAN_BOARD](pcie-lan-board.md) |
 
-## Limits of the device
+## Copper PHY 88X3340
 
-- The help shows no commands for VLAN, LAG or mirroring, only raw register access (**confirmed**, log; the help output has gaps).
-- LACP or RSTP would need additional software, for which the free heap is practically insufficient (**derived**).
+| Function | Chip | Device | Certainty |
+|---|---|---|---|
+| 100M to 10G including 2.5G and 5G | yes | yes; 1G and 10G links seen | confirmed |
+| Energy saving (EEE) | yes | offered at all speeds from 100M | confirmed |
+| Temperature sensor | yes, per Linux driver | off | derived |
+| MACsec, PTP | P variant only | not used by the firmware | assumed |
+
+Details: [88X3340](chips/88x3340p.md)
+
+## Other components
+
+| Component | Finding |
+|---|---|
+| [Microcontroller](chips/mcu.md) | type unknown, marking needed |
+| [LCMXO2](chips/lcmxo2.md) | presumably LEDs only |
 
 Sources: [Sources](sources.md)
 
-See also: [98DX8312](chips/98dx8312.md), [88X3340](chips/88x3340p.md), [VLAN registers](vlan.md)
+See also: [98DX8312](chips/98dx8312.md), [Trunk operation](trunk-operation.md), [VLAN registers](vlan.md)
 
 [Back to overview](../README.md)

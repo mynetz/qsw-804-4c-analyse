@@ -2,6 +2,10 @@
 
 **In short:** Chronology of the steps, newest first. The switch has only been read, never modified.
 
+## 2026-12-30: Capabilities summarised
+
+- Chip and device compared, see [Capabilities](capabilities.md).
+
 ## 2026-12-30: PHY capabilities and hidden commands
 
 - Speeds and EEE read from the PHY, see [88X3340](chips/88x3340p.md#capabilities-read-from-registers).
