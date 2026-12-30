@@ -42,6 +42,6 @@ Beleg für alle: `rohdaten/qnap-console.log`. `show interfaces serdes ethernet 0
 - `wrd` steht in den Konfigurationsdateien, aber nicht in der Hilfe. Ob es interaktiv geht, ist ungetestet.
 - Port 5 zählt bei `0x12001400` (**bestätigt**, Log); `0x12000000 + Port × 0x400` ist **vermutet**.
 
-Siehe auch: Firmware, VLAN-Register
+Siehe auch: [Firmware](firmware.md), VLAN-Register
 
 [Zurück zur Übersicht](../README.md)

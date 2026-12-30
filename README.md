@@ -22,6 +22,10 @@
 
 - [Konsole](docs/konsole.md): Zugang und geprüfte Befehle
 
+### Technik
+
+- [Firmware](docs/firmware.md): Start, Flash-Aufteilung, Konfigurationsdateien
+
 ### Nachschlagen
 
 - [Offene Fragen](docs/offene-fragen.md)

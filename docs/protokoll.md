@@ -4,6 +4,7 @@
 
 ## 30.12.2026: Übernahme des bisherigen Stands
 
+- [Firmware](firmware.md) übernommen; Konfigurationsdateien erneut aus dem Log dekodiert, Ergebnis byteidentisch.
 - [Konsole](konsole.md) übernommen.
 - README, Glossar und Quellen angelegt.
 - Rohdaten und Werkzeuge unverändert kopiert.
