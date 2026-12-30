@@ -11,6 +11,12 @@
 
 `port_config` spricht die PHY-Adressen 4–11 an, obwohl an Adresse 8 kein PHY antwortet. Vermutlich teilt sich die Firmware mit einem größeren Modell.
 
+## Weitere Belege aus den Dateien
+
+- Der Bootlog meldet für Port 4–7 `type =3`, für Port 8–11 `type =1` (**bestätigt**). Das stützt die Aufteilung in zwei Portarten; die Bedeutung der Werte ist **vermutet**.
+- `xfi_tx` stellt die Sendesignale der Ports 8–11 von Hand ein (**bestätigt**). Das passt zu direkt angebundenen SFP+-Ports.
+- `eee_config` und `fc_qos_config` sprechen die PHY-Adressen **0–7** an, `port_config` und `led_config` dagegen 4–11 (**bestätigt**). Die frühere Analyse nennt nur 4–11. Die Dateien stammen also vermutlich aus verschiedenen Vorlagen.
+
 Siehe auch: [88X3340](chips/88x3340p.md), [Firmware](firmware.md)
 
 [Zurück zur Übersicht](../README.md)

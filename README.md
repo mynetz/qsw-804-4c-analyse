@@ -18,6 +18,8 @@
 
 30.12.2026: Bisherige Befunde aus der früheren Analyse übernommen. Messung der VLAN-Weitergabe steht aus.
 
+## Inhalt
+
 ### Nutzung
 
 - [Betrieb als Trunk-Switch](docs/trunk-betrieb.md): Hauptziel, Entscheidungsweg, Regeln
