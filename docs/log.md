@@ -10,6 +10,10 @@
 
 - Addresses are learned jointly for all VLANs, see [Trunk operation](trunk-operation.md#mac-learning-is-shared-by-all-vlans).
 
+## 2026-12-30: PHY assignment
+
+- Port and PHY numbers run in opposite directions, contrary to the earlier analysis, see [Ports](ports.md#port-and-phy-numbers-run-in-opposite-directions).
+
 ## 2026-12-30: Port status before the VLAN test
 
 - First new access to the switch, read only: exactly two ports have a link, see [Ports](ports.md).

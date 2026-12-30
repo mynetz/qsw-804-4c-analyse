@@ -18,7 +18,7 @@
 - How does the LED data reach the CPLD? See [LCMXO2](chips/lcmxo2.md).
 - What is on the underside of the board? See [Circuit board](board.md).
 - Which side is the host on the `LAN_BOARD` slot? See [LAN_BOARD](pcie-lan-board.md).
-- Which socket belongs to which port? See [Ports](ports.md).
+- Do port 4 and PHY 7, and port 6 and PHY 5, belong together? Which socket belongs to which port? See [Ports](ports.md).
 
 ## Firmware and console
 

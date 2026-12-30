@@ -5,11 +5,22 @@
 | Port | Finding | Status and evidence |
 |---|---|---|
 | 0–3 | not initialized | confirmed: commented out in `port_config`, boot log |
-| 4–7 | combo ports, PHY addresses 4–7 | derived, sockets not assigned |
+| 4–7 | combo ports, PHY address = 11 − port | derived, see below; sockets not assigned |
 | 8–11 | pure SFP+ ports | derived, sockets not assigned |
 | 5 | had a link when recorded: SGMII, 1G, full duplex | confirmed (log) |
 
 `port_config` addresses PHYs 4–11 although no PHY answers at address 8. The firmware is presumably shared with a larger model.
+
+## Port and PHY numbers run in opposite directions
+
+The earlier analysis assumed that port 4–7 equals PHY address 4–7. This is **refuted** by `raw-data/vlan-test/2026-12-30-phy-compare.log`:
+
+| Switch port | Link | PHY address with the same link |
+|---|---|---|
+| 5 | 10G | 6 (`3.0x20 = 0x1001`: link up) |
+| 7 | 1G | 4 (`3.0x8008 = 0xac00`: 1G, full duplex, link) |
+
+PHYs 5 and 7 have no link. Both pairs add up to 11, so port 4 is probably PHY 7 and port 6 PHY 5 (**derived**). Bit meanings: IEEE 802.3 and the Linux driver, from memory, not looked up again.
 
 ## Further evidence from the files
 
