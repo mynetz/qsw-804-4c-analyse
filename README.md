@@ -48,3 +48,12 @@
 - [Log](docs/log.md)
 
 Raw data is in `raw-data/`, scripts are in `tools/`. The firmware itself is not included for copyright reasons; [this guide](docs/firmware.md#reading-the-firmware-yourself) explains how to read it from your own device.
+
+## License
+
+Copyright (c) 2026 Christian Grönke
+
+- Scripts in `tools/`: [MIT](LICENSES/MIT.txt)
+- Texts and measurement data (`README.md`, `docs/`, `raw-data/`): [CC BY 4.0](LICENSES/CC-BY-4.0.txt)
+
+Messages and help texts of the device firmware quoted in the logs are excluded; they belong to their respective owners. This is an independent project, not affiliated with QNAP or Marvell. Product names are trademarks of their owners.
