@@ -1,6 +1,10 @@
 # Log
 
-**In short:** Chronology of the steps, newest first. So far, all entries are takeovers or evaluations of existing data, without new access to the switch.
+**In short:** Chronology of the steps, newest first. The switch has only been read, never modified.
+
+## 2026-12-30: Port status before the VLAN test
+
+- First new access to the switch, read only: exactly two ports have a link, see [Ports](ports.md).
 
 ## 2026-12-30: Wiki translated to English
 

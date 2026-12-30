@@ -6,10 +6,11 @@
 
 - `/dev/ttyUSB0`, 115200 8N1, no flow control, prompt `> `. **Confirmed** (log).
 - Only one program may use the port at a time.
-- The device belongs to `root:dialout`; without membership in `dialout`, `sudo` is needed. **Confirmed** (2026-12-30).
+- The device belongs to `root:dialout`. Membership in `dialout` is sufficient, `sudo` is not needed. **Confirmed** (2026-12-30).
+- For scripted reading use `tools/qsw_read.py`, which only accepts read commands.
 
 ```
-sudo picocom --baud 115200 --databits 8 --parity n --stopbits 1 --flow n \
+picocom --baud 115200 --databits 8 --parity n --stopbits 1 --flow n \
   --noreset --imap lfcrlf --logfile qnap-console.log /dev/ttyUSB0
 ```
 

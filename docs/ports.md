@@ -17,6 +17,11 @@
 - `xfi_tx` sets the transmit signals of ports 8–11 manually (**confirmed**). This fits directly attached SFP+ ports.
 - `eee_config` and `fc_qos_config` address PHYs **0–7**, whereas `port_config` and `led_config` address 4–11 (**confirmed**). The earlier analysis mentions only 4–11. The files therefore presumably come from different templates.
 
+## Port status before the VLAN test (2026-12-30)
+
+- Exactly two ports have a link: port 5 at 10G (10GBase-KR) and port 7 at 1G (SGMII). **Confirmed**, `raw-data/console/2026-12-30-link-check.log`.
+- `adapterA` reports 1G, so it is probably on port 7 and `adapterB` on port 5 (**derived** from the speeds). Both ports belong to the group 4–7, so this would be a copper–copper test if both use the RJ45 sockets.
+
 See also: [88X3340](chips/88x3340p.md), [Firmware](firmware.md)
 
 [Back to overview](../README.md)
