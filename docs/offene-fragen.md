@@ -13,6 +13,7 @@
 ## Hardware
 
 - Hat der Switch-Chip weitere nutzbare Prozessorkerne? Siehe [98DX8312](chips/98dx8312.md#prozessoren).
+- Wofür steht die letzte Null in `0xc81c0`? Siehe [98DX8312](chips/98dx8312.md#geräte-id).
 - Ist der PHY sicher die P-Variante mit MACsec und PTP? Siehe [88X3340](chips/88x3340p.md).
 - Welcher Mikrocontroller ist verbaut und was tut er? Siehe [Mikrocontroller](chips/mcu.md).
 - Wie kommen die LED-Daten zum CPLD? Siehe [LCMXO2](chips/lcmxo2.md).
