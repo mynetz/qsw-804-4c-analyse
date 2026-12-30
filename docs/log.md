@@ -59,9 +59,10 @@
 
 ## 2026-12-30: Takeover of the existing state
 
+- Firmware files and memory dumps are not included; [Firmware](firmware.md#reading-the-firmware-yourself) explains how to read them.
 - All topic pages created from the earlier analysis and checked against log and configuration files where possible.
 - Configuration files decoded again from the log, result byte-identical.
-- Raw data and tools copied unchanged.
+- Raw data and tools copied. Memory dumps in the console log are replaced by a note with the number of lines.
 - Repository created.
 
 [Back to overview](../README.md)

@@ -49,26 +49,59 @@ Read with `tools/qsw_flash_dump.py` on 2026-12-30. The files are in `raw-data/fi
 
 A restore has never been tested.
 
+## Reading the firmware yourself
+
+The firmware and the files in it belong to QNAP and Marvell and are deliberately not published here. Anyone who owns the device can read them from it. All steps only read.
+
+Requirements: serial console as described in [Console](console.md#access), Python 3 with `pyserial`, no other program on the port. The tools use `/dev/ttyUSB0`.
+
+```
+mkdir -p raw-data/firmware
+python3 tools/qsw_flash_dump.py 0xb0000000 0x200000 raw-data/firmware/copy1.bin
+python3 tools/qsw_flash_dump.py 0xb0200000 0x200000 raw-data/firmware/copy2.bin
+python3 tools/qsw_extract.py raw-data/firmware/copy1.bin raw-data/firmware/files
+```
+
+1. Each of the two dumps takes a little over 8 minutes (measured: 500 s).
+2. Compare the images with the SHA-256 values under [Backup](#backup). They only match for the same firmware version.
+3. `qsw_extract.py` finds the image and writes its 19 files. The second `device` file is named `device_2`.
+
+A single range can also be read by hand, for example `md 0xb01d3fe2 5283` for `vlan_config`. `tools/qsw_md_decode.py` turns such a console log back into files. `md` prints 32-bit little-endian words, so text appears scrambled in groups of four.
+
+Git ignores `raw-data/firmware/`. Do not publish its content.
+
+### Image format
+
+**Derived** from the image, checked by extracting both copies. Numbers are big-endian.
+
+| Offset | Content |
+|---|---|
+| `0x00` | `init`, header size `0x5c` |
+| `0x10` | total size |
+| `0x18` | version text, `0x38` creation date |
+| `0x58` | number of files |
+| `0x5c` | one entry of `0x30` bytes per file: checksum at `+4`, size at `+8`, name at `+12`, type at `+28`, position at `+40` (relative to the image start) |
+
 ## Configuration files
 
-| File | Address | Bytes | Content available |
-|---|---|---|---|
-| device (1) | `0xb01403ec` | 5357 | yes |
-| device (2) | `0xb01418d9` | 37438 | yes |
-| device_enable | `0xb01a6717` | 34 | yes |
-| mapping | `0xb01a6739` | 11268 | yes |
-| pizza | `0xb01a933d` | 172439 | yes |
-| led_config | `0xb01d34d4` | 1760 | yes |
-| eee_config | `0xb01d3bb4` | 1070 | yes |
-| vlan_config | `0xb01d3fe2` | 5283 | yes |
-| vlan_autoLeran | `0xb01d5485` | 120 | yes |
-| port_autoLeran | `0xb01d54fd` | 3240 | yes |
-| port_config | `0xb01d61a5` | 1699 | yes |
-| fc_qos_config | `0xb01d6848` | 13422 | yes |
-| jumbo_9216 | `0xb01d9cb6` | 1195 | yes |
-| xfi_tx | `0xb01da161` | 713 | yes |
+| File | `md` address | Bytes |
+|---|---|---|
+| device (1) | `0xb01403ec` | 5357 |
+| device (2) | `0xb01418d9` | 37438 |
+| device_enable | `0xb01a6717` | 34 |
+| mapping | `0xb01a6739` | 11268 |
+| pizza | `0xb01a933d` | 172439 |
+| led_config | `0xb01d34d4` | 1760 |
+| eee_config | `0xb01d3bb4` | 1070 |
+| vlan_config | `0xb01d3fe2` | 5283 |
+| vlan_autoLeran | `0xb01d5485` | 120 |
+| port_autoLeran | `0xb01d54fd` | 3240 |
+| port_config | `0xb01d61a5` | 1699 |
+| fc_qos_config | `0xb01d6848` | 13422 |
+| jumbo_9216 | `0xb01d9cb6` | 1195 |
+| xfi_tx | `0xb01da161` | 713 |
 
-Addresses and sizes: **confirmed** (`config list`). The available files are decoded in `raw-data/qsw-config/`. According to the boot log the image also contains `sbus_master`, `serdes`, `swap`, `phy_fw_A1` and `microInit`; `config list` does not show them.
+Addresses and sizes: **confirmed** (`config list`). The files themselves are not part of this repository, see [Reading the firmware yourself](#reading-the-firmware-yourself). According to the boot log the image also contains `sbus_master`, `serdes`, `swap`, `phy_fw_A1` and `microInit`; `config list` does not show them.
 
 `md 0xb01d34d0 28512` reads everything from `led_config` to `xfi_tx` in about 7 seconds (per earlier analysis). The dump was read twice without contradictions (**confirmed** with `tools/qsw_md_decode.py`).
 

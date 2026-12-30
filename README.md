@@ -47,4 +47,4 @@
 - [Sources](docs/sources.md)
 - [Log](docs/log.md)
 
-Raw data is in `raw-data/`, scripts are in `tools/`.
+Raw data is in `raw-data/`, scripts are in `tools/`. The firmware itself is not included for copyright reasons; [this guide](docs/firmware.md#reading-the-firmware-yourself) explains how to read it from your own device.
