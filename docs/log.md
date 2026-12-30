@@ -2,6 +2,11 @@
 
 **In short:** Chronology of the steps, newest first. The switch has only been read, never modified.
 
+## 2026-12-30: Firmware backup
+
+- Both firmware copies read, identical apart from 224 bytes in the boot loader, see [Firmware](firmware.md#backup).
+- Flash address 0 is at `0xb0100000`, not `0xb0000000`.
+
 ## 2026-12-30: Research on the switch chip
 
 - The Linux driver does not support ID `0xc81c`; new, unverified hints at internal ARM cores, see [98DX8312](chips/98dx8312.md#processors).

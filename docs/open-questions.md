@@ -22,8 +22,8 @@
 
 ## Firmware and console
 
-- What do `mapping`, `pizza` and the two `device` files contain? See [Firmware](firmware.md).
-- Can the whole flash be read with `md`? See [Firmware](firmware.md).
+- Why does boot loader copy 1 read differently in 224 bytes? See [Firmware](firmware.md#backup).
+- Which checksum do the image files use? See [Firmware](firmware.md#backup).
 - Does `wrd` work interactively? See [Console](console.md).
 
 [Back to overview](../README.md)
