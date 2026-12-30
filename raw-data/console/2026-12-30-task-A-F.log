@@ -1,0 +1,141 @@
+
+> reg r 0x01210040
+Address: 0x1210040	Data: 0x4004000
+> reg r 0x01210044
+Address: 0x1210044	Data: 0x30008000
+> reg r 0x01210048
+Address: 0x1210048	Data: 0x200
+> reg r 0x0121004c
+Address: 0x121004c	Data: 0x0
+> reg r 0x01210050
+Address: 0x1210050	Data: 0x4004000
+> reg r 0x01210054
+Address: 0x1210054	Data: 0x30008000
+> reg r 0x01210058
+Address: 0x1210058	Data: 0x200
+> reg r 0x0121005c
+Address: 0x121005c	Data: 0x0
+> reg r 0x01210070
+Address: 0x1210070	Data: 0x4004000
+> reg r 0x01210074
+Address: 0x1210074	Data: 0x30008000
+> reg r 0x01210078
+Address: 0x1210078	Data: 0x200
+> reg r 0x0121007c
+Address: 0x121007c	Data: 0x0
+> reg r 0x032c0000
+Address: 0x32c0000	Data: 0x0
+> reg r 0x032c0004
+Address: 0x32c0004	Data: 0x3ffc10
+> reg r 0x032c0008
+Address: 0x32c0008	Data: 0x0
+> reg r 0x032c000c
+Address: 0x32c000c	Data: 0x0
+> reg r 0x032c0640
+Address: 0x32c0640	Data: 0x0
+> reg r 0x032cffe0
+Address: 0x32cffe0	Data: 0x0
+> reg r 0x03280640
+Address: 0x3280640	Data: 0x0
+> reg r 0x4b000000
+Address: 0x4b000000	Data: 0x0
+> reg r 0x170003a0
+Address: 0x170003a0	Data: 0x8100
+> reg r 0x170003a4
+Address: 0x170003a4	Data: 0x8100
+> reg r 0x1700039c
+Address: 0x1700039c	Data: 0x88a8
+> reg r 0x03000140
+Address: 0x3000140	Data: 0x240005f2
+> xsmireg r 0 4 1 0x4
+0x71
+> xsmireg r 0 4 1 0x5
+0x9a
+> xsmireg r 0 4 1 0x7
+0x9
+> xsmireg r 0 4 1 0x8
+0x9701
+> xsmireg r 0 4 1 0xb
+0x1a4
+> xsmireg r 0 4 1 0x15
+0x3
+> xsmireg r 0 4 3 0x14
+0xe
+> xsmireg r 0 4 3 0x15
+0x3
+> xsmireg r 0 4 7 0x20
+0x7181
+> xsmireg r 0 4 7 0x3c
+0xe
+> xsmireg r 0 4 7 0x3e
+0x3
+> xsmireg r 0 4 31 0xf08a
+0xffff
+> xsmireg r 0 4 31 0xf08c
+0xffff
+> xsmireg r 0 6 1 0x4
+0x71
+> xsmireg r 0 6 1 0x5
+0x9a
+> xsmireg r 0 6 1 0x7
+0x9
+> xsmireg r 0 6 1 0x8
+0x9701
+> xsmireg r 0 6 1 0xb
+0x1a4
+> xsmireg r 0 6 1 0x15
+0x3
+> xsmireg r 0 6 3 0x14
+0xe
+> xsmireg r 0 6 3 0x15
+0x3
+> xsmireg r 0 6 7 0x20
+0x7181
+> xsmireg r 0 6 7 0x3c
+0xe
+> xsmireg r 0 6 7 0x3e
+0x3
+> xsmireg r 0 6 31 0xf08a
+0xffff
+> xsmireg r 0 6 31 0xf08c
+0xffff
+> heap
+Heap remaining space: 1648
+
+> show interfaces status all
+Dev/Port       Mode       Link  Speed  Duplex  Loopback Mode
+--------  --------------  ----  -----  ------  -------------
+     0/0  Port not initialized or non-supported mode
+     0/1  Port not initialized or non-supported mode
+     0/2  Port not initialized or non-supported mode
+     0/3  Port not initialized or non-supported mode
+     0/4      10GBase-KR  Down
+     0/5      10GBase-KR    Up    10G    Full           None
+     0/6      10GBase-KR  Down
+     0/7           SGMII    Up     1G    Full           None
+     0/8      10GBase-KR  Down
+     0/9      10GBase-KR  Down
+    0/10      10GBase-KR  Down
+    0/11      10GBase-KR  Down
+    0/12  Port not initialized or non-supported mode
+    0/13  Port not initialized or non-supported mode
+    0/14  Port not initialized or non-supported mode
+    0/15  Port not initialized or non-supported mode
+    0/16  Port not initialized or non-supported mode
+    0/17  Port not initialized or non-supported mode
+    0/18  Port not initialized or non-supported mode
+    0/19  Port not initialized or non-supported mode
+    0/20  Port not initialized or non-supported mode
+    0/21  Port not initialized or non-supported mode
+    0/22  Port not initialized or non-supported mode
+    0/23  Port not initialized or non-supported mode
+    0/24  Port not initialized or non-supported mode
+    0/25  Port not initialized or non-supported mode
+    0/26  Port not initialized or non-supported mode
+    0/27  Port not initialized or non-supported mode
+    0/28  Port not initialized or non-supported mode
+    0/29  Port not initialized or non-supported mode
+    0/30  Port not initialized or non-supported mode
+    0/31  Port not initialized or non-supported mode
+    0/32  Port not initialized or non-supported mode
+> 

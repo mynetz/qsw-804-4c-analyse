@@ -17,7 +17,7 @@ ALLOWED = [re.compile(p) for p in (
     r"config list", r"heap", r"mib-cnt \d{1,2}",
     r"md 0xb[01][0-9a-f]{6} \d{1,6}",
     r"reg r 0x[0-9a-f]{8}",
-    r"xsmireg r 0 \d{1,2} \d{1,2} (0x[0-9a-f]{1,4}|\d)",
+    r"xsmireg r 0 \d (\d|0x1f) (0x[0-9a-f]{1,4}|\d)",
 )]
 
 
