@@ -1,0 +1,470 @@
+
+
+CM3 BootROM: Mar  9 2017 11:50:45
+
+BootROM Version: 0.6
+Core 0
+
+Validating image in SPI flash...
+
+
+Micro-Init Booton: Mar  6 2017 16:42:42
+
+Boot Version: 1.0.09
+
+Flash manuf_id: 0xc2 , Flash dev_id: 0x2019
+
+Press x to choose Xmodem...
+
+Validating flash images integrity...
+
+Validate bootloader @0x0 ..  is OK.
+
+Validate bootloader @0x200000 ..  is OK.
+
+1st copy ...  OK.
+
+2nd copy ...  OK.
+
+===> Activate 1st copy ...
+
+Image Created: 2018-03-22_09:47:07
+
+Image Version number: V1.0
+
+Image includes:
+device
+device
+sbus_master
+serdes
+swap
+phy_fw_A1
+microInit
+device_enable
+mapping
+pizza
+led_config
+eee_config
+vlan_config
+vlan_autoLeran
+port_autoLeran
+port_config
+fc_qos_config
+jumbo_9216
+xfi_tx
+
+Running Micro-init...
+
+
+FreeRTOS 7.3.0 - Marvell cm3 Aldrin release 2014.T3.0
+
+Build Version: HWS_AP_PORT_CTRL_CM3_FW_0.0.3 
+Micro_Init uploaded from Flash
+Compiled: Jul  3 2017 , 16:09:32
+FW Version: 1.0.10 QNAP 1.0.0
+
+microinit_init_hw_stracture: Device ID = 0xc81c0
+microinit_init_hw_stracture ended ok
+microinit_init ended ok
+microinit_main finished ok
+
+processing files:
+
+
+file: device, type=2 size=5357 address=0xb01403ec
+======================================================
+
+
+file: device, type=2 size=37438 address=0xb01418d9
+======================================================
+
+
+file: sbus_master, type=3 size=9936 address=0xb014ab17
+======================================================
+
+
+file: serdes, type=4 size=24242 address=0xb014d1e7
+======================================================
+
+
+file: swap, type=7 size=16290 address=0xb0153099
+======================================================
+Device Revision = 0x0
+UNQ table finished OK
+PHY: XSMI if 0, addr 0x4, vendor 0x2b, id 0x1a, rev 0x3
+Found Phy Fw file phy_fw_A1, for vendor 0x2b, id 0x1a, rev 0x3
+Ticks 1855
+OK - firmware ver = 0.2.8.0
+
+
+file: microInit, type=5 size=145724 address=0xb0182ddb
+======================================================
+
+
+file: device_enable, type=2 size=34 address=0xb01a6717
+======================================================
+
+
+file: mapping, type=2 size=11268 address=0xb01a6739
+======================================================
+
+
+file: pizza, type=2 size=172439 address=0xb01a933d
+======================================================
+
+
+file: led_config, type=1 size=1760 address=0xb01d34d4
+======================================================
+
+
+file: eee_config, type=1 size=1070 address=0xb01d3bb4
+======================================================
+
+
+file: vlan_config, type=1 size=5283 address=0xb01d3fe2
+======================================================
+
+
+file: vlan_autoLeran, type=1 size=120 address=0xb01d5485
+======================================================
+
+
+file: port_autoLeran, type=1 size=3240 address=0xb01d54fd
+======================================================
+
+
+file: port_config, type=1 size=1699 address=0xb01d61a5
+======================================================
+All ports configured according to Marvell Aldrin RD.
+interface ethernet 0/0  speed 10000 mode 10GBase-KR
+interface ethernet 0/1  speed 10000 mode 10GBase-KR
+interface ethernet 0/2  speed 10000 mode 10GBase-KR
+interface ethernet 0/3  speed 10000 mode 10GBase-KR
+Port 0/4 set to mode 10GBase-KR.
+Rx train on port 4 ...OK
+Enable port 0/4
+
+Port 0/5 set to mode 10GBase-KR.
+Rx train on port 5 ...OK
+Enable port 0/5
+
+Port 0/6 set to mode 10GBase-KR.
+Rx train on port 6 ...OK
+Enable port 0/6
+
+Port 0/7 set to mode 10GBase-KR.
+Rx train on port 7 ...OK
+Enable port 0/7
+
+Port 0/8 set to mode 10GBase-KR.
+Rx train on port 8 ...OK
+Enable port 0/8
+
+Port 0/9 set to mode 10GBase-KR.
+Rx train on port 9 ...OK
+Enable port 0/9
+
+Port 0/10 set to mode 10GBase-KR.
+Rx train on port 10 ...OK
+Enable port 0/10
+
+Port 0/11 set to mode 10GBase-KR.
+Rx train on port 11 ...OK
+Enable port 0/11
+
+Register Polarity swap on port 0/2  tx=0x0  rx=0x1
+Register Polarity swap on port 0/6  tx=0x0  rx=0x1
+Dev/Port       Mode       Link  Speed  Duplex  Loopback Mode
+--------  --------------  ----  -----  ------  -------------
+     0/0  Port not initialized or non-supported mode
+     0/1  Port not initialized or non-supported mode
+     0/2  Port not initialized or non-supported mode
+     0/3  Port not initialized or non-supported mode
+     0/4      10GBase-KR  Down
+     0/5      10GBase-KR  Down
+     0/6      10GBase-KR  Down
+     0/7      10GBase-KR  Down
+     0/8      10GBase-KR  Down
+     0/9      10GBase-KR  Down
+    0/10      10GBase-KR  Down
+    0/11      10GBase-KR  Down
+    0/12  Port not initialized or non-supported mode
+    0/13  Port not initialized or non-supported mode
+    0/14  Port not initialized or non-supported mode
+    0/15  Port not initialized or non-supported mode
+    0/16  Port not initialized or non-supported mode
+    0/17  Port not initialized or non-supported mode
+    0/18  Port not initialized or non-supported mode
+    0/19  Port not initialized or non-supported mode
+    0/20  Port not initialized or non-supported mode
+    0/21  Port not initialized or non-supported mode
+    0/22  Port not initialized or non-supported mode
+    0/23  Port not initialized or non-supported mode
+    0/24  Port not initialized or non-supported mode
+    0/25  Port not initialized or non-supported mode
+    0/26  Port not initialized or non-supported mode
+    0/27  Port not initialized or non-supported mode
+    0/28  Port not initialized or non-supported mode
+    0/29  Port not initialized or non-supported mode
+    0/30  Port not initialized or non-supported mode
+    0/31  Port not initialized or non-supported mode
+    0/32  Port not initialized or non-supported mode
+
+
+file: fc_qos_config, type=1 size=13422 address=0xb01d6848
+======================================================
+
+
+file: jumbo_9216, type=1 size=1195 address=0xb01d9cb6
+======================================================
+
+
+file: xfi_tx, type=1 size=713 address=0xb01da161
+======================================================
+> port_configuration_change() port_num =0x4 mode = 0x7 state = 0x2 type =3 
+
+0x0001810c =0 
+
+port_configuration_change() port_num =0x5 mode = 0x7 state = 0x2 type =3 
+
+port_configuration_change() port_num =0x6 mode = 0x7 state = 0x2 type =3 
+
+port_configuration_change() port_num =0x7 mode = 0x7 state = 0x2 type =3 
+
+port_configuration_change() port_num =0x8 mode = 0x7 state = 0x2 type =1 
+
+port_configuration_change() port_num =0x9 mode = 0x7 state = 0x2 type =1 
+
+port_configuration_change() port_num =0xa mode = 0x7 state = 0x2 type =1 
+
+port_configuration_change() port_num =0xb mode = 0x7 state = 0x2 type =1 
+
+Port 0/5 set to mode SGMII.
+Enable port 0/5
+
+port_configuration_change() port_num =0x5 mode = 0x1 state = 0x1 type =4 
+
+port_configuration_change() port_num =0x5 mode = 0x1 state = 0x0 type =4 
+
+Port 0/5 set to mode SGMII.
+Enable port 0/5
+
+port_configuration_change() port_num =0x5 mode = 0x1 state = 0x1 type =4 
+
+
+> 
+> ls
+Command not recognised.  Enter "help" to view a list of available commands.
+
+> hekl  lp
+
+help:
+ Lists all the registered commands
+
+port <Cmd> <Port> <Tune Mode> <Port Mode>
+<Cmd> - init, link, tune, down
+<Tune Mode> 1=RxOnly
+<Port Mode> 7=_10GKR
+port init 58 7
+port link 58 7
+port tune 58 1
+ap_oper <Cmd> <Local Port> <Remote Port> <Mode> <FecAbil> <FecReq>
+<Cmd> -start, ena, dis, show
+<Mode> -7=_10GBase_KR
+<FecAbil>-0=Fc,1=dis,2=Rs,3=Both
+<FecReqap_stats <Cmd> <Port> <Peer Port>
+<Cmd> - port, pair, clr, info
+
+ap_dbg reg <Reg> <Value>
+
+introp <Cmd> <Param> <value>
+<Cmd> - show, cfg
+<Param> - Tx Dis Dur=0, Ability: Dur=1, Max int=2, Fail int=3
+          AP: dur=4, Link=5, PD: Dur=6, Link=7
+
+dump <Cmd> <Port>
+<Cmd> - all, port
+
+reg <Cmd> <Address>
+<Cmd> - r (read) / w (write) /  g (reag group of registers)
+<Address> - Register Address
+<Value> / <num>  - Value to write / num of words treg_dump <Active> <Enhanced>
+<Active> - ena, dis
+<Enhanced> - 0=ctrl, 1=ctrl & Internal
+
+reset:
+ Reset the board.
+
+heap:
+ Print heap status.
+
+md <address> <byte count>:
+ Dump memory region to console.
+
+mw <address> <value>:
+ Write value to memory.
+
+sleep <seconds>:
+ Suspend CLI task for specified number of seconds.
+
+send-irq
+ Generates doorbell interrupt from cm3 to msys.
+
+mib-cnt <portNum>:
+ Show MIB counter register for port.
+
+config run <name> :
+ Run specified configuration file.
+config list:
+ Display list of configuration files
+
+w {address} {data} [mask]:
+ Direct write 32 bit value.
+
+wr {address} {range} {data1} {mask1} {data2} {mask2} ...:
+ Direct write 32 bit value for range of addresses.
+
+interface ethernet {device}/{port#} <negotiation|speed|serdes|flow control>
+ Configures PP port.
+
+show interfaces {status | serdes} ...:
+ Displays information for given interfaces.
+show version:
+ Display version of running firmware
+
+xsmireg <r/w> <interface> <xsmi_address> <device> <reg_address> [value - for write opertaion]
+
+i2c r/w ch address offset_width offset size / bytes (xx xx xx in hex)
+ Read / Write from / to I2C device
+
+> config list
+Available configuration(s):_________________________
+-- file:       device,   type=2,   useBmp=1,   size=  5357,  address=0xb01403ec
+-- file:       device,   type=2,   useBmp=1,   size= 37438,  address=0xb01418d9
+-- file: device_enable,   type=2,   useBmp=1,   size=    34,  address=0xb01a6717
+-- file:      mapping,   type=2,   useBmp=1,   size= 11268,  address=0xb01a6739
+-- file:        pizza,   type=2,   useBmp=1,   size=172439,  address=0xb01a933d
+-- file:   led_config,   type=1,   useBmp=1,   size=  1760,  address=0xb01d34d4
+-- file:   eee_config,   type=1,   useBmp=1,   size=  1070,  address=0xb01d3bb4
+-- file:  vlan_config,   type=1,   useBmp=1,   size=  5283,  address=0xb01d3fe2
+-- file: vlan_autoLeran,   type=1,   useBmp=1,   size=   120,  address=0xb01d5485
+-- file: port_autoLeran,   type=1,   useBmp=1,   size=  3240,  address=0xb01d54fd
+-- file:  port_config,   type=1,   useBmp=1,   size=  1699,  address=0xb01d61a5
+-- file: fc_qos_config,   type=1,   useBmp=1,   size= 13422,  address=0xb01d6848
+-- file:   jumbo_9216,   type=1,   useBmp=1,   size=  1195,  address=0xb01d9cb6
+-- file:       xfi_tx,   type=1,   useBmp=1,   size=   713,  address=0xb01da161
+Total:__________________________________14  file(s).
+> show version
+MicroInit version: 1.0.10
+Compiled: Jul  3 2017
+> show interfaces status
+error: Need to specify the protocol.
+Command: <show> finished with error -1
+> show interfaces serdes
+error: Need to specify show interfaces serdes parameters.
+Command: <show> finished with error -1
+> config list
+Available configuration(s):_________________________
+-- file:       device,   type=2,   useBmp=1,   size=  5357,  address=0xb01403ec
+-- file:       device,   type=2,   useBmp=1,   size= 37438,  address=0xb01418d9
+-- file: device_enable,   type=2,   useBmp=1,   size=    34,  address=0xb01a6717
+-- file:      mapping,   type=2,   useBmp=1,   size= 11268,  address=0xb01a6739
+-- file:        pizza,   type=2,   useBmp=1,   size=172439,  address=0xb01a933d
+-- file:   led_config,   type=1,   useBmp=1,   size=  1760,  address=0xb01d34d4
+-- file:   eee_config,   type=1,   useBmp=1,   size=  1070,  address=0xb01d3bb4
+-- file:  vlan_config,   type=1,   useBmp=1,   size=  5283,  address=0xb01d3fe2
+-- file: vlan_autoLeran,   type=1,   useBmp=1,   size=   120,  address=0xb01d5485
+-- file: port_autoLeran,   type=1,   useBmp=1,   size=  3240,  address=0xb01d54fd
+-- file:  port_config,   type=1,   useBmp=1,   size=  1699,  address=0xb01d61a5
+-- file: fc_qos_config,   type=1,   useBmp=1,   size= 13422,  address=0xb01d6848
+-- file:   jumbo_9216,   type=1,   useBmp=1,   size=  1195,  address=0xb01d9cb6
+-- file:       xfi_tx,   type=1,   useBmp=1,   size=   713,  address=0xb01da161
+Total:__________________________________14  file(s).
+> heap
+Heap remaining space: 1648
+
+> mib-cnt 5
+Counters for port 5. Offset 0x12001400
+Good octets received:        0x000000000027D495
+Unicast frames received:     609
+Broadcast frames received:   14930
+> show interfaces status all
+Dev/Port       Mode       Link  Speed  Duplex  Loopback Mode
+--------  --------------  ----  -----  ------  -------------
+     0/0  Port not initialized or non-supported mode
+     0/1  Port not initialized or non-supported mode
+     0/2  Port not initialized or non-supported mode
+     0/3  Port not initialized or non-supported mode
+     0/4      10GBase-KR  Down
+     0/5           SGMII    Up     1G    Full           None
+     0/6      10GBase-KR  Down
+     0/7      10GBase-KR  Down
+     0/8      10GBase-KR  Down
+     0/9      10GBase-KR  Down
+    0/10      10GBase-KR  Down
+    0/11      10GBase-KR  Down
+    0/12  Port not initialized or non-supported mode
+    0/13  Port not initialized or non-supported mode
+    0/14  Port not initialized or non-supported mode
+    0/15  Port not initialized or non-supported mode
+    0/16  Port not initialized or non-supported mode
+    0/17  Port not initialized or non-supported mode
+    0/18  Port not initialized or non-supported mode
+    0/19  Port not initialized or non-supported mode
+    0/20  Port not initialized or non-supported mode
+    0/21  Port not initialized or non-supported mode
+    0/22  Port not initialized or non-supported mode
+    0/23  Port not initialized or non-supported mode
+    0/24  Port not initialized or non-supported mode
+    0/25  Port not initialized or non-supported mode
+    0/26  Port not initialized or non-supported mode
+    0/27  Port not initialized or non-supported mode
+    0/28  Port not initialized or non-supported mode
+    0/29  Port not initialized or non-supported mode
+    0/30  Port not initialized or non-supported mode
+    0/31  Port not initialized or non-supported mode
+    0/32  Port not initialized or non-supported mode
+> show interfaces serdes ethernet 0/5
+error: Can't show interfaces serdes 'ethernet'.
+Command: <show> finished with error -1
+> show interfaces status ethernet 0/5
+Dev/Port       Mode       Link  Speed  Duplex  Loopback Mode
+--------  --------------  ----  -----  ------  -------------
+     0/5           SGMII    Up     1G    Full           None
+> md 0xb01a6714 64
+[memory dump removed: 2 lines]
+> md 0xb01d5484 124
+[memory dump removed: 4 lines]
+> xsmireg r 0 4 1 3
+0x9a3
+> xsmireg r 0 5 1 3
+0x9a3
+> xsmireg r 0 4 3 0xd00d
+0x6983
+> md 0xb01d34d0 28512
+[memory dump removed: 891 lines]
+> md 0xb01d34d0 28512
+[memory dump removed: 891 lines]
+> reg r 0x032c0010
+Address: 0x32c0010	Data: 0x3
+> reg r 0x032c0014
+Address: 0x32c0014	Data: 0x3ffc20
+> reg r 0x032c0018
+Address: 0x32c0018	Data: 0x4000
+> reg r 0x032c001c
+Address: 0x32c001c	Data: 0x1ffe
+> reg r 0x032c0020
+Address: 0x32c0020	Data: 0x0
+> reg r 0x03280010
+Address: 0x3280010	Data: 0xffffffff
+> reg r 0x03280014
+Address: 0x3280014	Data: 0x1
+> reg r 0x4b000040
+Address: 0x4b000040	Data: 0xffffffff
+> reg r 0x4b000044
+Address: 0x4b000044	Data: 0x3
+> reg r 0x4b000080
+Address: 0x4b000080	Data: 0x0
+> xsmireg r 0 8 1 3
+0xffff
+> 
