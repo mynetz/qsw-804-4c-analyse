@@ -4,6 +4,7 @@
 
 ## 30.12.2026: Übernahme des bisherigen Stands
 
+- [Konsole](konsole.md) übernommen.
 - README, Glossar und Quellen angelegt.
 - Rohdaten und Werkzeuge unverändert kopiert.
 - Repository angelegt.

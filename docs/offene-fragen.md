@@ -6,4 +6,8 @@
 
 - Gibt der Switch getaggte Frames ab Werk unverändert weiter?
 
+## Firmware und Konsole
+
+- Funktioniert `wrd` interaktiv, und löscht das Lesen die MIB-Zähler? Siehe [Konsole](konsole.md).
+
 [Zurück zur Übersicht](../README.md)

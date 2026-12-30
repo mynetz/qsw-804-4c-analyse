@@ -18,6 +18,10 @@
 
 30.12.2026: Bisherige Befunde aus der früheren Analyse übernommen. Messung der VLAN-Weitergabe steht aus.
 
+### Nutzung
+
+- [Konsole](docs/konsole.md): Zugang und geprüfte Befehle
+
 ### Nachschlagen
 
 - [Offene Fragen](docs/offene-fragen.md)
