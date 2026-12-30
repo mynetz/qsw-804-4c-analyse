@@ -26,6 +26,7 @@
 
 - [Switch-Chip 98DX8312](docs/chips/98dx8312.md)
 - [Kupfer-PHY 88X3340](docs/chips/88x3340p.md)
+- [Mikrocontroller](docs/chips/mcu.md)
 - [Firmware](docs/firmware.md): Start, Flash-Aufteilung, Konfigurationsdateien
 
 ### Nachschlagen

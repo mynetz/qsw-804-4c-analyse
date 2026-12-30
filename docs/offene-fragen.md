@@ -10,6 +10,7 @@
 
 - Hat der Switch-Chip weitere nutzbare Prozessorkerne? Siehe [98DX8312](chips/98dx8312.md#prozessoren).
 - Ist der PHY sicher die P-Variante mit MACsec und PTP? Siehe [88X3340](chips/88x3340p.md).
+- Welcher Mikrocontroller ist verbaut und was tut er? Siehe [Mikrocontroller](chips/mcu.md).
 
 ## Firmware und Konsole
 
