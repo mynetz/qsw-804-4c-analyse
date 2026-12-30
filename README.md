@@ -29,6 +29,7 @@
 - [Kupfer-PHY 88X3340](docs/chips/88x3340p.md)
 - [Mikrocontroller](docs/chips/mcu.md)
 - [Logikbaustein LCMXO2](docs/chips/lcmxo2.md)
+- [Platine](docs/platine.md)
 - [Firmware](docs/firmware.md): Start, Flash-Aufteilung, Konfigurationsdateien
 
 ### Nachschlagen

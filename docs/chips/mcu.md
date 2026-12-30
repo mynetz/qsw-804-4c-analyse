@@ -10,6 +10,6 @@
 
 **Vorsicht:** `MCU_ISP` nicht anschließen, ein Programmiergerät könnte den Baustein löschen. `MCU_DEBUG_CONSOLE` nur mit Zustimmung, zunächst nur mithörend, nach Messung des Pegels und ohne VCC.
 
-Siehe auch: Platine
+Siehe auch: [Platine](../platine.md)
 
 [Zurück zur Übersicht](../../README.md)

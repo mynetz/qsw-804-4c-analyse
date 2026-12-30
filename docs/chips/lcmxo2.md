@@ -8,6 +8,6 @@
 
 **Vorsicht:** JTAG nicht anschließen, den Baustein nicht löschen oder programmieren.
 
-Siehe auch: Platine, [Firmware](../firmware.md)
+Siehe auch: [Platine](../platine.md), [Firmware](../firmware.md)
 
 [Zurück zur Übersicht](../../README.md)

@@ -12,6 +12,7 @@
 - Ist der PHY sicher die P-Variante mit MACsec und PTP? Siehe [88X3340](chips/88x3340p.md).
 - Welcher Mikrocontroller ist verbaut und was tut er? Siehe [Mikrocontroller](chips/mcu.md).
 - Wie kommen die LED-Daten zum CPLD? Siehe [LCMXO2](chips/lcmxo2.md).
+- Was befindet sich auf der Unterseite der Platine? Siehe [Platine](platine.md).
 
 ## Firmware und Konsole
 

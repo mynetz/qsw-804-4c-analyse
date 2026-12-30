@@ -4,6 +4,7 @@
 
 ## 30.12.2026: Übernahme des bisherigen Stands
 
+- [Platine](platine.md) übernommen.
 - [Hardware-Übersicht](hardware.md) übernommen.
 - [LCMXO2](chips/lcmxo2.md) übernommen.
 - [Mikrocontroller](chips/mcu.md) übernommen.
