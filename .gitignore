@@ -1,0 +1,3 @@
+# Firmware-Abbilder gehoeren QNAP bzw. Marvell und bleiben lokal
+rohdaten/firmware/
+__pycache__/
